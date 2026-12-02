@@ -1,0 +1,227 @@
+{
+  "id": "tkd-general",
+  "title": "Allmänna frågor",
+  "description": "",
+  "cards": [
+    {
+      "q": "Vad betyder 'Bal Gisool'?",
+      "a": "Bentekniker",
+      "choices": [
+        "Omvänd sidspark",
+        "Bentekniker",
+        "Hoppande omvänd krokspark",
+        "Krosstekniker"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Tul'?",
+      "a": "Mönster"
+    },
+    {
+      "q": "Vad betyder 'Matsogi'?",
+      "a": "Kamp"
+    },
+    {
+      "q": "Vad betyder 'Kyok Pa'?",
+      "a": "Krosstekniker"
+    },
+    {
+      "q": "Vad betyder 'Hosin Sul'?",
+      "a": "Självförsvar"
+    },
+    {
+      "q": "Vad grundade TKD?",
+      "a": "General Choi Hong Hi",
+      "choices": [
+        "Lee Won-kuk",
+        "Park Tae-joon",
+        "Nam Tae-hi",
+        "General Choi Hong Hi"
+      ]
+    },
+    {
+      "q": "Hur många Kup grader finns",
+      "a": "10",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ]
+    },
+    {
+      "q": "Hur många Dan grader finns",
+      "a": "9",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ]
+    },
+    {
+      "q": "Vilken ordning av bältfärger är rätt?",
+      "a": "vitt - gult - grönt - blått - rött - svart",
+      "choices": [
+        "vitt - rött - grönt - blått - gul - svart",
+        "vitt - gult - blått - grönt - rött - svart",
+        "vitt - gult - grönt - blått - rött - svart",
+        "svart - gult - grönt - blått - rött - vitt"
+      ]
+    },
+    {
+      "q": "Vad är 'Shoon Hwan Do'",
+      "a": "Taekwon-Do cirkel"
+    },
+    {
+      "q": "Hur defineras Taekwon-Do enligt definitionen av TKD-encyclopedin",
+      "a": "The Korean art of self-defence"
+    },
+    {
+      "q": "När grundades TKD",
+      "a": "1955",
+      "choices": [
+        "1955",
+        "1944",
+        "1966",
+        "1977"
+      ]
+    },
+    {
+      "q": "När grundades ITF",
+      "a": "1966",
+      "choices": [
+        "1965",
+        "1964",
+        "1966",
+        "1967"
+      ]
+    },
+    {
+      "q": "Vem var den förste presidenten för ITF?",
+      "a": "General Choi Hong Hi",
+      "choices": [
+        "Lee Won-kuk",
+        "Park Tae-joon",
+        "Nam Tae-hi",
+        "General Choi Hong Hi"
+      ]
+    },
+    {
+      "q": "Vad heter vår nationella organisation för TKD ITF?",
+      "a": "SIF",
+      "choices": [
+        "SIF",
+        "ITF",
+        "AETF",
+        "WTF"
+      ]
+    },
+    {
+      "q": "Vad heter vår kontinentala organisation för TKD ITF?",
+      "a": "AETF",
+      "choices": [
+        "SIF",
+        "ITF",
+        "AETF",
+        "WTF"
+      ]
+    },
+    {
+      "q": "Vad heter vår världsorganisation för TKD ITF?",
+      "a": "ITF",
+      "choices": [
+        "SIF",
+        "ITF",
+        "AETF",
+        "WTF"
+      ]
+    },
+    {
+      "q": "Vad heter högsta målomrade på kroppen på koreanska",
+      "a": "nopunde",
+      "choices": [
+        "nopunde",
+        "kaunde",
+        "najunde",
+        "meonde"
+      ]
+    },
+    {
+      "q": "Vad heter mellersta målomrade på kroppen på koreanska",
+      "a": "kaunde",
+      "choices": [
+        "kaunde",
+        "keunde",
+        "meonde",
+        "nopunde"
+      ]
+    },
+    {
+      "q": "Vad heter lägsta målomrade på kroppen på koreanska",
+      "a": "najunde",
+      "choices": [
+        "kaunde",
+        "gipeunde",
+        "nopunde",
+        "najunde"
+      ]
+    },
+    {
+      "q": "Hur många tekniker finns det ungefär inom TKD",
+      "a": "3200",
+      "choices": [
+        "3100",
+        "3200",
+        "320",
+        "230"
+      ]
+    },
+    {
+      "q": "Vad heter träningslokal på koreanska",
+      "a": "dojang",
+      "choices": [
+        "danjang",
+        "dojeung",
+        "dojang",
+        "deungjang"
+      ]
+    },
+    {
+      "q": "Vad heter träningsdräkt på koreanska",
+      "a": "dobok",
+      "choices": [
+        "dobok ",
+        "hanbok",
+        "gunbok",
+        "gyobok"
+      ]
+    },
+    {
+      "q": "Vad heter slag på koreanska",
+      "a": "jirugi"
+    },
+    {
+      "q": "Vad heter spark på koreanska",
+      "a": "chagi"
+    },
+    {
+      "q": "Vad heter blockering på koreanska",
+      "a": "makgi"
+    },
+    {
+      "q": "Vad heter ställning på koreanska",
+      "a": "sogi"
+    },
+    {
+      "q": "Vilken är INTE en typ av facing",
+      "a": "round facing",
+      "choices": [
+        "full facing",
+        "side facing",
+        "half facing",
+        "round facing"
+      ]
+    }
+  ]
+}

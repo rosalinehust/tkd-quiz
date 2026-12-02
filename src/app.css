@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-desk: #dce5ee;
+  --color-ink: #1b2a41;
+  --color-ink-soft: #4a5b73;
+  --color-rule: #bfd3e6;
+  --color-margin: #d6403a;
+  --color-card: #fdfeff;
+  --color-right: #2a8a5e;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-card: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+html, body { background: var(--color-desk); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 6px; }
+
+/* An index card: red header rule, blue ruled lines. */
+.index-card {
+  background-color: var(--color-card);
+  background-image:
+    linear-gradient(var(--color-margin) 0 0),
+    repeating-linear-gradient(to bottom, transparent 0 31px, var(--color-rule) 31px 32px);
+  background-size: 100% 4px, 100% 100%;
+  background-repeat: no-repeat;
+  background-position: 0 44px, 0 0;
+  border-radius: 10px;
+  box-shadow: 0 1px 0 rgb(27 42 65 / 0.15), 0 8px 24px -12px rgb(27 42 65 / 0.35);
+  font-family: var(--font-card);
+}
+
+/* Flip animation */
+.flip { perspective: 1200px; display: block; width: 100%; text-align: inherit; }
+.flip-inner { position: relative; transform-style: preserve-3d; transition: transform 0.45s ease; min-height: 16rem; }
+.flip-inner.is-flipped { transform: rotateX(180deg); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; display: grid; place-items: center; padding: 3.5rem 1.5rem 1.5rem; }
+.face.back { transform: rotateX(180deg); }
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner { transition: none; }
+}
+
+.btn { border-radius: 8px; padding: 0.6rem 1rem; font-weight: 600; border: 2px solid var(--color-ink); background: white; color: var(--color-ink); cursor: pointer; }
+.btn:hover { background: rgb(27 42 65 / 0.07); }
+.btn-solid { background: var(--color-ink); color: var(--color-card); }
+.btn-solid:hover { background: #12203a; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }

@@ -1,0 +1,317 @@
+{
+  "id": "tkd-kup4",
+  "title": "Kup 4",
+  "description": "",
+  "cards": [
+    {
+      "q": "Vad innebär 'Niunja So Tora Yop Chagi'?",
+      "a": "Omvänd sidspark",
+      "choices": [
+        "Omvänd sidspark",
+        "Hoppande omvänd sidspark",
+        "Hoppande omvänd krokspark",
+        "Omvänd sidspark följd av sidspark"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Niunja So Tora Yop Chagi/Yop Chagi'?",
+      "a": "Omvänd sidspark följd av sidspark",
+      "choices": [
+        "Hoppande omvänd sidspark",
+        "Omvänd sidspark följd av sidspark",
+        "Hoppande omvänd krokspark",
+        "Omvänd sidspark"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Niunja So Twimyo Tora Goro Chagi'?",
+      "a": "Hoppande omvänd krokspark",
+      "choices": [
+        "Omvänd sidspark följd av sidspark",
+        "Hoppande omvänd sidspark",
+        "Omvänd sidspark",
+        "Hoppande omvänd krokspark"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Niunja So Twimyo Tora Yop Chagi'?",
+      "a": "Hoppande omvänd sidspark",
+      "choices": [
+        "Hoppande omvänd sidspark",
+        "Omvänd sidspark",
+        "Omvänd sidspark följd av sidspark",
+        "Hoppande omvänd krokspark"
+      ]
+    },
+    {
+      "q": "Hur många rörelser har Won Hyo Tul?",
+      "a": "28 rörelser",
+      "choices": [
+        "Omvänd sidspark",
+        "38 rörelser",
+        "32 rörelser",
+        "28 rörelser"
+      ]
+    },
+    {
+      "q": "Hur många rörelser har Yul Gok Tul?",
+      "a": "38 rörelser",
+      "choices": [
+        "Omvänd sidspark",
+        "32 rörelser",
+        "28 rörelser",
+        "38 rörelser"
+      ]
+    },
+    {
+      "q": "Hur många rörelser har Joong Gun Tul?",
+      "a": "32 rörelser",
+      "choices": [
+        "32 rörelser",
+        "28 rörelser",
+        "Omvänd sidspark",
+        "38 rörelser"
+      ]
+    },
+    {
+      "q": "Vad innebär 'I-jung Yop Chagi Kaunde/Nopunde'?",
+      "a": "50 st serier på varje ben med dubbel sidspark mitten / hög",
+      "choices": [
+        "tår",
+        "50 st serier på varje ben med dubbel sidspark mitten / hög",
+        "Rakt slag, 1 planka",
+        "Omvänd sidspark"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Ibo Matsogi'?",
+      "a": "2 stegsparring, startar i L-ställning med guardblockering",
+      "choices": [
+        "\"Följa John\" krokspark 1 min",
+        "Hoppande",
+        "2 stegsparring, startar i L-ställning med guardblockering",
+        "Kamp endast höga bentekniker"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Yaksok Matsogi - Goro Chagi'?",
+      "a": "\"Följa John\" krokspark 1 min",
+      "choices": [
+        "\"Följa John\" krokspark 1 min",
+        "Kamp endast höga bentekniker",
+        "vända om",
+        "2 stegsparring, startar i L-ställning med guardblockering"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Bal Jaju Matsogi'?",
+      "a": "Kamp endast höga bentekniker",
+      "choices": [
+        "\"Följa John\" krokspark 1 min",
+        "Kamp endast höga bentekniker",
+        "Omvänd sidspark, 1 planka",
+        "2 stegsparring, startar i L-ställning med guardblockering"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Ap Joomuk Jirugi'?",
+      "a": "Rakt slag, 1 planka",
+      "choices": [
+        "Rakt slag, 1 planka",
+        "Hoppande spark rakt upp, axelhöjd",
+        "Omvänd sidspark, 1 planka",
+        "vertikal"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Tora Yop Chagi'?",
+      "a": "Omvänd sidspark, 1 planka",
+      "choices": [
+        "Hoppande spark rakt upp, axelhöjd",
+        "solarplexus",
+        "Omvänd sidspark, 1 planka",
+        "Rakt slag, 1 planka"
+      ]
+    },
+    {
+      "q": "Vad innebär 'Twimyo Nopi Ap Chagi'?",
+      "a": "Hoppande spark rakt upp, axelhöjd",
+      "choices": [
+        "Omvänd sidspark",
+        "Rakt slag, 1 planka",
+        "Omvänd sidspark, 1 planka",
+        "Hoppande spark rakt upp, axelhöjd"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Sewo'?",
+      "a": "vertikal",
+      "choices": [
+        "lediga / slut för idag",
+        "solarplexus",
+        "vertikal",
+        "U-formad"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Digutja'?",
+      "a": "U-formad",
+      "choices": [
+        "vända om",
+        "tår",
+        "uppåt",
+        "U-formad"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Myong chi'?",
+      "a": "solarplexus",
+      "choices": [
+        "fritagning ur grepp",
+        "tår",
+        "pressande",
+        "solarplexus"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Noolo'?",
+      "a": "pressande",
+      "choices": [
+        "lediga / slut för idag",
+        "pressande",
+        "U-formad",
+        "Hoppande"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Hae san'?",
+      "a": "lediga / slut för idag",
+      "choices": [
+        "på egen tid",
+        "Hoppande",
+        "lediga / slut för idag",
+        "tår"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Twigi'?",
+      "a": "Hoppande",
+      "choices": [
+        "tår",
+        "fritagning ur grepp",
+        "Hoppande",
+        "lediga / slut för idag"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Ollyo'?",
+      "a": "uppåt",
+      "choices": [
+        "vända om",
+        "uppåt",
+        "vertikal",
+        "tår"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Balkut'?",
+      "a": "tår",
+      "choices": [
+        "på egen tid",
+        "tår",
+        "U-formad",
+        "Hoppande"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Jappyosul tae'?",
+      "a": "fritagning ur grepp",
+      "choices": [
+        "fritagning ur grepp",
+        "på egen tid",
+        "U-formad",
+        "vända om"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Dwiro tora'?",
+      "a": "vända om",
+      "choices": [
+        "uppåt",
+        "fritagning ur grepp",
+        "U-formad",
+        "vända om"
+      ]
+    },
+    {
+      "q": "Vad betyder 'Gorung aopsi'?",
+      "a": "på egen tid",
+      "choices": [
+        "solarplexus",
+        "på egen tid",
+        "U-formad",
+        "lediga / slut för idag"
+      ]
+    },
+    {
+      "q": "Vad är 'Him Ui Wolli'?",
+      "a": "Teori om kraft",
+      "choices": [
+        "Etikett",
+        "på egen tid",
+        "Taekwon-Do cirkel",
+        "Teori om kraft"
+      ]
+    },
+    {
+      "q": "Vad är 'Kyun Hyung'?",
+      "a": "Jämnvikt (balans)",
+      "choices": [
+        "Jämnvikt (balans)",
+        "Reaktionskraft",
+        "Massa",
+        "Andningskontroll"
+      ]
+    },
+    {
+      "q": "Vad är 'Hohup Jojul'?",
+      "a": "Andningskontroll",
+      "choices": [
+        "Jämnvikt (balans)",
+        "Reaktionskraft",
+        "Koncentration",
+        "Andningskontroll"
+      ]
+    },
+    {
+      "q": "Vad är 'Moa Junbi Sogi B'?",
+      "a": "Stängd ställning B",
+      "choices": [
+        "Bakrebens ställning",
+        "Stängd ställning B",
+        "Låg ställning",
+        "Korsande ställning"
+      ]
+    },
+    {
+      "q": "Vad är 'Dwitbal Sogi'?",
+      "a": "Bakrebens ställning",
+      "choices": [
+        "Bakrebens ställning",
+        "Fixerad ställning",
+        "Låg ställning",
+        "Korsande ställning"
+      ]
+    },
+    {
+      "q": "Vad är 'Nachuo Sogi'?",
+      "a": "Låg ställning",
+      "choices": [
+        "Fixerad ställning",
+        "Böjd ställning",
+        "Låg ställning",
+        "Korsande ställning"
+      ]
+    }
+  ]
+}
