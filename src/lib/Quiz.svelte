@@ -111,7 +111,7 @@
     <Choices
       card={q.card}
       choices={q.choices}
-      nextLabel={idx + 1 < questions.length ? 'Next question' : 'See results'}
+      nextLabel={idx + 1 < questions.length ? 'Nästa fråga' : 'Visa resultat'}
       onnext={next}
     />
   {/key}

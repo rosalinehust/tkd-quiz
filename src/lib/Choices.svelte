@@ -30,7 +30,7 @@
 </script>
 
 {#if multi}
-  <p class="font-sans text-sm font-semibold text-ink-soft">Select all that apply.</p>
+  <p class="font-sans text-sm font-semibold text-ink-soft">Välj alla alternativ som stämmer.</p>
 {/if}
 
 <ul class="flex flex-col gap-3">
@@ -54,7 +54,7 @@
         {#if checked}
           <!-- Text cue as well as colour, so the result doesn't depend on colour vision. -->
           <span class="ml-auto text-sm font-semibold">
-            {#if isCorrect && isSel}✓ correct{:else if isCorrect}{multi ? 'missed' : '✓ the answer'}{:else if isSel}✗ not correct{/if}
+            {#if isCorrect && isSel}✓ rätt{:else if isCorrect}{multi ? 'missat' : '✓ svaret'}{:else if isSel}✗ fel{/if}
           </span>
         {/if}
       </button>

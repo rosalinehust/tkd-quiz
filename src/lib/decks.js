@@ -26,8 +26,8 @@ export const decks = Object.entries(files)
 export const ALL_DECKS_ID = 'all-decks';
 export const allDeck = {
   id: ALL_DECKS_ID,
-  title: 'All decks',
-  description: 'A mix of every card from every deck.',
+  title: 'Alla kortlek',
+  description: 'En mix av varje kort från alla kortlek.',
   cards: decks.flatMap((d) => d.cards.map((card, idx) => ({ ...card, deckId: d.id, idx })))
 };
 export const deckList = decks.length > 1 ? [allDeck, ...decks] : decks;

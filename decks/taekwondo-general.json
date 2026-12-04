@@ -11,23 +11,28 @@
         "Bentekniker",
         "Hoppande omvänd krokspark",
         "Krosstekniker"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Tul'?",
-      "a": "Mönster"
+      "a": "Mönster",
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Matsogi'?",
-      "a": "Kamp"
+      "a": "Kamp",
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Kyok Pa'?",
-      "a": "Krosstekniker"
+      "a": "Krosstekniker",
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Hosin Sul'?",
-      "a": "Självförsvar"
+      "a": "Självförsvar",
+      "category": "Terminologi"
     },
     {
       "q": "Vem grundade TKD?",
@@ -37,7 +42,8 @@
         "Park Tae-joon",
         "Nam Tae-hi",
         "General Choi Hong Hi"
-      ]
+      ],
+      "category": "Historia"
     },
     {
       "q": "Hur många Kup grader finns",
@@ -47,7 +53,8 @@
         "9",
         "8",
         "7"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Hur många Dan grader finns",
@@ -57,7 +64,8 @@
         "9",
         "8",
         "7"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vilken ordning av bältfärger är rätt?",
@@ -67,15 +75,13 @@
         "vitt - gult - blått - grönt - rött - svart",
         "vitt - gult - grönt - blått - rött - svart",
         "svart - gult - grönt - blått - rött - vitt"
-      ]
-    },
-    {
-      "q": "Vad är 'Shoon Hwan Do'",
-      "a": "Taekwon-Do cirkel"
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Hur defineras Taekwon-Do enligt definitionen av TKD-encyclopedin",
-      "a": "The Korean art of self-defence"
+      "a": "The Korean art of self-defence",
+      "category": "Allmän"
     },
     {
       "q": "När grundades TKD",
@@ -85,7 +91,8 @@
         "1944",
         "1966",
         "1977"
-      ]
+      ],
+      "category": "Historia"
     },
     {
       "q": "När grundades ITF",
@@ -95,7 +102,8 @@
         "1964",
         "1966",
         "1967"
-      ]
+      ],
+      "category": "Historia"
     },
     {
       "q": "Vem var den förste presidenten för ITF?",
@@ -105,7 +113,8 @@
         "Park Tae-joon",
         "Nam Tae-hi",
         "General Choi Hong Hi"
-      ]
+      ],
+      "category": "Historia"
     },
     {
       "q": "Vad heter vår nationella organisation för TKD ITF?",
@@ -115,7 +124,8 @@
         "ITF",
         "AETF",
         "WTF"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter vår kontinentala organisation för TKD ITF?",
@@ -125,7 +135,8 @@
         "ITF",
         "AETF",
         "WTF"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter vår världsorganisation för TKD ITF?",
@@ -135,7 +146,8 @@
         "ITF",
         "AETF",
         "WTF"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter högsta målomrade på kroppen på koreanska",
@@ -145,7 +157,8 @@
         "kaunde",
         "najunde",
         "meonde"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter mellersta målomrade på kroppen på koreanska",
@@ -155,7 +168,8 @@
         "keunde",
         "meonde",
         "nopunde"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter lägsta målomrade på kroppen på koreanska",
@@ -165,7 +179,8 @@
         "gipeunde",
         "nopunde",
         "najunde"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Hur många tekniker finns det ungefär inom TKD",
@@ -175,7 +190,8 @@
         "3200",
         "320",
         "230"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad heter träningslokal på koreanska",
@@ -185,7 +201,8 @@
         "dojeung",
         "dojang",
         "deungjang"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad heter träningsdräkt på koreanska",
@@ -195,23 +212,28 @@
         "hanbok",
         "gunbok",
         "gyobok"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad heter slag på koreanska",
-      "a": "jirugi"
+      "a": "jirugi",
+      "category": "Terminologi"
     },
     {
       "q": "Vad heter spark på koreanska",
-      "a": "chagi"
+      "a": "chagi",
+      "category": "Terminologi"
     },
     {
       "q": "Vad heter blockering på koreanska",
-      "a": "makgi"
+      "a": "makgi",
+      "category": "Terminologi"
     },
     {
       "q": "Vad heter ställning på koreanska",
-      "a": "sogi"
+      "a": "sogi",
+      "category": "Terminologi"
     },
     {
       "q": "Vilka olika typer av facing finns",
@@ -222,15 +244,8 @@
         "side facing",
         "round facing",
         "half facing"
-      ]
-    },
-    {
-      "q": "Ge exempel för full facing",
-      "type": "long",
-      "a": "??",
-      "points": [
-        "Light reactions make ATP and NADPH"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Nämn minst 3 olika delar av handen som man använder som \"verktyg\" vid attackteknik (på koreanska)",
@@ -242,7 +257,8 @@
         "sonkal",
         "sonkal dung",
         "sonkut"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Nämn minst 3 olika delar av foten som man använder som \"verktyg\" vid attackteknik (på koreanska)",
@@ -254,7 +270,8 @@
         "balkal",
         "dwitkumchi",
         "dwitchook"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Hur låter ordningstalen 1-10 på koreanska",
@@ -271,7 +288,8 @@
         "yuhdup",
         "ahop",
         "yeul"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vilka 5 tävlingsgrenar finns inom TKD ITF",
@@ -283,7 +301,8 @@
         "krosstekniker (kross)",
         "speciella tekniker (spec)",
         "traditionell kamp"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vilka olika ålderskategorier indelas tävlande i under tävlingar i Sverige",
@@ -296,7 +315,8 @@
         "Yngre Juniorer (13-14)",
         "Juniorer (15-17)",
         "Seniorer (18->)"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad är det för skillnad mellan kamptävling enligt A-klassregler och B-klassregler?",
@@ -308,7 +328,8 @@
         "krosstekniker (kross)",
         "speciella tekniker (spec)",
         "traditionell kamp"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad är poängfördelningen i kamp enligt A-klassregler?",
@@ -318,7 +339,8 @@
         "slag 1p mellan och hög sektion",
         "spark 2p mellansektion",
         "spark 3p hög sektion"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad är poängfördelningen i kamp enligt B-klassregler?",
@@ -328,17 +350,20 @@
         "slag 1p",
         "spark 2p",
         "snurrande spark 3p"
-      ]
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad betyder orden TAE, KWON, DO?",
       "type": "long",
-      "a": "slag 1p, spark 2p, snurrande spark 3p",
+      "a": "Hopp/flygning med bentekniker, slag/förstöring med handen/knytnäven, väg och moral",
       "points": [
-        "slag 1p",
-        "spark 2p",
-        "snurrande spark 3p"
-      ]
+        "Hopp/flygning med bentekniker",
+        "slag/förstöring med handen/knytnäven",
+        "väg",
+        "moral"
+      ],
+      "category": "Allmän"
     },
     {
       "q": "Vad är Shoon Hwan Do (förklara)?",
@@ -351,7 +376,8 @@
         "mönster", 
         "självförsvar", 
         "redskapsträning"
-      ]
+      ],
+      "category": "Allmän"
     }
   ]
 }

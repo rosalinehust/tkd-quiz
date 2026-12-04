@@ -13,7 +13,13 @@
 }
 
 html, body { background: var(--color-desk); color: var(--color-ink); }
-body { font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+/* body { font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; } */
+body {
+  background-image: linear-gradient(rgb(220 229 238 / 0.4), rgb(220 229 238 / 0.4)), url('/dojang.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
 
 :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 6px; }
 
@@ -46,3 +52,12 @@ body { font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; 
 .btn-solid { background: var(--color-ink); color: var(--color-card); }
 .btn-solid:hover { background: #12203a; }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Translucent panel so text stays readable over a photo background */
+.panel {
+  background-color: rgb(253 254 255 / 0.8); /* same as --color-card, 80% opaque */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
