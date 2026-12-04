@@ -27,7 +27,7 @@
       <p class="mt-1 text-ink-soft">Välj kup. Kort du missar kommer tillbaka tidigare.</p>
     </header>
 
-    <div class="panel flex flex-row gap-4 font-sans">
+    <div class="panel flex flex-row flex-wrap gap-4 font-sans">
       {#if shownDecks.length}
           <label class="flex items-center gap-2 text-sm font-semibold">
             Kortlek
