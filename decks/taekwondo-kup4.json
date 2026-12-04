@@ -11,7 +11,8 @@
         "Hoppande omvänd sidspark",
         "Hoppande omvänd krokspark",
         "Omvänd sidspark följd av sidspark"
-      ]
+      ],
+      "category": "Bentekniker"
     },
     {
       "q": "Vad innebär 'Niunja So Tora Yop Chagi/Yop Chagi'?",
@@ -21,7 +22,8 @@
         "Omvänd sidspark följd av sidspark",
         "Hoppande omvänd krokspark",
         "Omvänd sidspark"
-      ]
+      ],
+      "category": "Bentekniker"
     },
     {
       "q": "Vad innebär 'Niunja So Twimyo Tora Goro Chagi'?",
@@ -31,7 +33,8 @@
         "Hoppande omvänd sidspark",
         "Omvänd sidspark",
         "Hoppande omvänd krokspark"
-      ]
+      ],
+      "category": "Bentekniker"
     },
     {
       "q": "Vad innebär 'Niunja So Twimyo Tora Yop Chagi'?",
@@ -41,7 +44,8 @@
         "Omvänd sidspark",
         "Omvänd sidspark följd av sidspark",
         "Hoppande omvänd krokspark"
-      ]
+      ],
+      "category": "Bentekniker"
     },
     {
       "q": "Hur många rörelser har Won Hyo Tul?",
@@ -51,7 +55,8 @@
         "38 rörelser",
         "32 rörelser",
         "28 rörelser"
-      ]
+      ],
+      "category": "Mönster"
     },
     {
       "q": "Hur många rörelser har Yul Gok Tul?",
@@ -61,7 +66,8 @@
         "32 rörelser",
         "28 rörelser",
         "38 rörelser"
-      ]
+      ],
+      "category": "Mönster"
     },
     {
       "q": "Hur många rörelser har Joong Gun Tul?",
@@ -71,17 +77,19 @@
         "28 rörelser",
         "Omvänd sidspark",
         "38 rörelser"
-      ]
+      ],
+      "category": "Mönster"
     },
     {
       "q": "Vad innebär 'I-jung Yop Chagi Kaunde/Nopunde'?",
-      "a": "50 st serier på varje ben med dubbel sidspark mitten / hög",
+      "a": "Dubbel sidspark mitten / hög (50 st serier på varje ben)",
       "choices": [
         "tår",
-        "50 st serier på varje ben med dubbel sidspark mitten / hög",
+        "Dubbel sidspark mitten / hög (50 st serier på varje ben)",
         "Rakt slag, 1 planka",
         "Omvänd sidspark"
-      ]
+      ],
+      "category": "Balans"
     },
     {
       "q": "Vad innebär 'Ibo Matsogi'?",
@@ -91,7 +99,8 @@
         "Hoppande",
         "2 stegsparring, startar i L-ställning med guardblockering",
         "Kamp endast höga bentekniker"
-      ]
+      ],
+      "category": "KAmp"
     },
     {
       "q": "Vad innebär 'Yaksok Matsogi - Goro Chagi'?",
@@ -101,7 +110,8 @@
         "Kamp endast höga bentekniker",
         "vända om",
         "2 stegsparring, startar i L-ställning med guardblockering"
-      ]
+      ],
+      "category": "Kamp"
     },
     {
       "q": "Vad innebär 'Bal Jaju Matsogi'?",
@@ -111,7 +121,8 @@
         "Kamp endast höga bentekniker",
         "Omvänd sidspark, 1 planka",
         "2 stegsparring, startar i L-ställning med guardblockering"
-      ]
+      ],
+      "category": "Kamp"
     },
     {
       "q": "Vad innebär 'Ap Joomuk Jirugi'?",
@@ -121,7 +132,8 @@
         "Hoppande spark rakt upp, axelhöjd",
         "Omvänd sidspark, 1 planka",
         "vertikal"
-      ]
+      ],
+      "category": "Krosstekniker"
     },
     {
       "q": "Vad innebär 'Tora Yop Chagi'?",
@@ -131,7 +143,8 @@
         "solarplexus",
         "Omvänd sidspark, 1 planka",
         "Rakt slag, 1 planka"
-      ]
+      ],
+      "category": "Krosstekniker"
     },
     {
       "q": "Vad innebär 'Twimyo Nopi Ap Chagi'?",
@@ -141,7 +154,8 @@
         "Rakt slag, 1 planka",
         "Omvänd sidspark, 1 planka",
         "Hoppande spark rakt upp, axelhöjd"
-      ]
+      ],
+      "category": "Krosstekniker"
     },
     {
       "q": "Vad betyder 'Sewo'?",
@@ -151,7 +165,8 @@
         "solarplexus",
         "vertikal",
         "U-formad"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Digutja'?",
@@ -161,7 +176,8 @@
         "tår",
         "uppåt",
         "U-formad"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Myong chi'?",
@@ -171,7 +187,8 @@
         "tår",
         "pressande",
         "solarplexus"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Noolo'?",
@@ -181,7 +198,8 @@
         "pressande",
         "U-formad",
         "Hoppande"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Hae san'?",
@@ -191,7 +209,8 @@
         "Hoppande",
         "lediga / slut för idag",
         "tår"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Twigi'?",
@@ -201,7 +220,8 @@
         "fritagning ur grepp",
         "Hoppande",
         "lediga / slut för idag"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Ollyo'?",
@@ -211,7 +231,8 @@
         "uppåt",
         "vertikal",
         "tår"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Balkut'?",
@@ -221,7 +242,8 @@
         "tår",
         "U-formad",
         "Hoppande"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Jappyosul tae'?",
@@ -231,7 +253,8 @@
         "på egen tid",
         "U-formad",
         "vända om"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Dwiro tora'?",
@@ -241,7 +264,8 @@
         "fritagning ur grepp",
         "U-formad",
         "vända om"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad betyder 'Gorung aopsi'?",
@@ -251,7 +275,8 @@
         "på egen tid",
         "U-formad",
         "lediga / slut för idag"
-      ]
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad är 'Him Ui Wolli'?",
@@ -261,27 +286,57 @@
         "på egen tid",
         "Taekwon-Do cirkel",
         "Teori om kraft"
-      ]
+      ],
+      "category": "Teori"
     },
     {
-      "q": "Vad är 'Kyun Hyung'?",
+      "q": "Vad betyder ordet 'Kyun Hyung'?",
       "a": "Jämnvikt (balans)",
       "choices": [
         "Jämnvikt (balans)",
         "Reaktionskraft",
         "Massa",
         "Andningskontroll"
-      ]
+      ],
+      "category": "Teori"
     },
     {
-      "q": "Vad är 'Hohup Jojul'?",
+      "q": "Vad är 'Kyun Hyung' (förklara)?",
+      "a": "Balans är av yttersta vikt inom de flesta idrotter, inte minst inom TKD. Genom en välbalanserad kropp kan en utövare utföra effektiva och kraftfulla tekniker. I motsats så fås den obalancerade lätt på fall. Man ska stå i en ställning som är stabil och flexibel, både vid attack och försvar.\n\nFör att bibehålla bästa balans bör tyngdpunkten vara centrerad när vikten är jämt fördelad på benen. När man måste fördela kroppstyngden till en fot, bör den koncentreras till centrum av foten. Flexibilitet och knäfjädring är också viktigt för ha balans till snabba attack- och försvarstekniker.",
+      "type": "long",
+      "choices": [
+        "balans är viktig för att utföra effektiva och kraftfulla tekniker",
+        "stabil och flexibel ställning vid attack och försvar",
+        "tyngdpunkten bör vara centrerad när vikten är fördelad på benen",
+        "på en fot: vikten bör koncentreras på centrum av foten",
+        "flexibilitet och knäfjädring"
+      ],
+      "category": "Teori"
+    },
+    {
+      "q": "Vad betyder ordet 'Hohup Jojul'?",
       "a": "Andningskontroll",
       "choices": [
         "Jämnvikt (balans)",
         "Reaktionskraft",
         "Koncentration",
         "Andningskontroll"
-      ]
+      ],
+      "category": "Terminologi"
+    },
+    {
+      "q": "Vad är 'Hohup Jojul' (förklara)?",
+      "a": "Kontrollerad andning påverkar inte bara någons snabbhet och uthållighet utan även kroppens förmåga att ta emot slag samt ökar kraften i en attack.\nVid attack och försvar görs en hastig utanding som avbryts vid ögonblicket för kontakt. När andningen avbryts spänns musklerna i överkroppen vilket ger dig extra skydd samt ger dig extra kraft när du attackerar din motståndare.",
+      "type": "long",
+      "points": [
+        "kontrollerad andning",
+        "snabbhet",
+        "uthållighet",
+        "ta emot slag",
+        "ökar kraften",
+        "hastig utandning som avbryts som gör att musklerna spänns"
+      ],
+      "category": "Terminologi"
     },
     {
       "q": "Vad är 'Moa Junbi Sogi B'?",

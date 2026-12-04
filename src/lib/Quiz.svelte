@@ -1,6 +1,8 @@
 <script>
   import { shuffle, record } from './progress.js';
   import { startChallenge, submitScore } from './supabase.js';
+  import { isLongCard, isMcCard } from './decks.js';
+  import Choices from './Choices.svelte';
 
   let { deck, ranked = false, onexit, onboard } = $props();
 
@@ -19,26 +21,39 @@
   let submit = $state({ status: 'idle', score: 0, error: '' }); // idle | sending | sent | error
 
   function build() {
-    return shuffle(deck.cards.map((card, i) => ({ card, i })))
+    // Long-answer cards can't be multiple choice, so they never enter a quiz.
+    const eligible = deck.cards
+      .map((card, i) => ({ card, i }))
+      .filter(({ card }) => !isLongCard(card));
+    if (!eligible.length) {
+      throw new Error('This deck only has written-answer cards, so there is nothing to quiz. Use Study mode');
+    }
+    const source = deck.pool ?? deck.cards; // whole deck, even when filtered by category
+    return shuffle(eligible)
       .slice(0, ROUND)
       .map(({ card, i }) => {
-        // In the combined deck, draw wrong options only from the card's own source deck.
+        // Wrong options for short cards come from the card's own source deck. Long and
+        // multiple-choice cards are never used as distractors.
         const pool = [...new Set(
-          deck.cards.filter((c) => c.deckId === card.deckId).map((c) => c.a)
+          source
+            .filter((c) => !isLongCard(c) && !isMcCard(c) && c.deckId === card.deckId)
+            .map((c) => c.a)
         )];
-        const choices = card.choices
+        const choices = card.correct
+          ? card.choices
+          : card.choices
           ? [...new Set([...card.choices, card.a])]
           : shuffle(pool.filter((a) => a !== card.a)).slice(0, 3).concat(card.a);
-        return { card, i, choices: shuffle(choices) };
+        return { card, i, choices };
       });
   }
 
   async function begin() {
     phase = 'loading';
     try {
+      questions = build(); // build first so a failure doesn't waste a server session
       if (ranked) sessionId = await startChallenge(deck.id); // server starts the clock
-      questions = build();
-      idx = 0; correct = 0; picked = null;
+      idx = 0; correct = 0;
       submit = { status: 'idle', score: 0, error: '' };
       phase = 'playing';
     } catch (e) {
@@ -48,17 +63,11 @@
   }
   begin();
 
-  function choose(choice) {
-    if (picked !== null) return;
-    picked = choice;
+  function next(ok) {
     const q = questions[idx];
-    const ok = choice === q.card.a;
     if (ok) correct += 1;
     record(deck.id, q.card, q.i, ok);
-  }
-
-  function next() {
-    if (idx + 1 < questions.length) { idx += 1; picked = null; }
+    if (idx + 1 < questions.length) idx += 1;
     else phase = 'done';
   }
 
@@ -98,32 +107,14 @@
     <p class="text-2xl leading-snug">{q.card.q}</p>
   </section>
 
-  <ul class="flex flex-col gap-3">
-    {#each q.choices as choice}
-      {@const isAnswer = choice === q.card.a}
-      <li>
-        <button
-          class="btn w-full text-left"
-          class:!border-right={picked !== null && isAnswer}
-          class:!bg-right={picked !== null && isAnswer}
-          class:!text-card={picked !== null && isAnswer}
-          class:!border-margin={picked === choice && !isAnswer}
-          class:!text-margin={picked === choice && !isAnswer}
-          disabled={picked !== null && picked !== choice && !isAnswer}
-          onclick={() => choose(choice)}
-        >
-          {choice}
-        </button>
-      </li>
-    {/each}
-  </ul>
-
-  {#if picked !== null}
-    <p class="font-semibold" aria-live="polite">
-      {picked === q.card.a ? 'Rätt.' : `Fel, svaret är '${q.card.a}'.`}
-    </p>
-    <button class="btn btn-solid" onclick={next}>{idx + 1 < questions.length ? 'Nästa fråga' : 'Se resultat'}</button>
-  {/if}
+  {#key idx}
+    <Choices
+      card={q.card}
+      choices={q.choices}
+      nextLabel={idx + 1 < questions.length ? 'Next question' : 'See results'}
+      onnext={next}
+    />
+  {/key}
 
 {:else}
   <section class="index-card px-5 pb-6 pt-14">

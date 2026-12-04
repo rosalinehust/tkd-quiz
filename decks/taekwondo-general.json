@@ -214,13 +214,143 @@
       "a": "sogi"
     },
     {
-      "q": "Vilken är INTE en typ av facing",
-      "a": "round facing",
-      "choices": [
+      "q": "Vilka olika typer av facing finns",
+      "answer": [0, 1, 3],
+      "type": "mc",
+      "options": [
         "full facing",
         "side facing",
-        "half facing",
-        "round facing"
+        "round facing",
+        "half facing"
+      ]
+    },
+    {
+      "q": "Ge exempel för full facing",
+      "type": "long",
+      "a": "??",
+      "points": [
+        "Light reactions make ATP and NADPH"
+      ]
+    },
+    {
+      "q": "Nämn minst 3 olika delar av handen som man använder som \"verktyg\" vid attackteknik (på koreanska)",
+      "type": "long",
+      "a": "app joomuk, dung joomuk, sonkal, sonkal dung, sonkut, m.fl.",
+      "points": [
+        "ap joomuk",
+        "dung joomuk",
+        "sonkal",
+        "sonkal dung",
+        "sonkut"
+      ]
+    },
+    {
+      "q": "Nämn minst 3 olika delar av foten som man använder som \"verktyg\" vid attackteknik (på koreanska)",
+      "type": "long",
+      "a": "baldung, apkumchi, balkal, dwitkumchi, dwitchook, m.fl.",
+      "points": [
+        "baldung",
+        "apkumchi",
+        "balkal",
+        "dwitkumchi",
+        "dwitchook"
+      ]
+    },
+    {
+      "q": "Hur låter ordningstalen 1-10 på koreanska",
+      "type": "long",
+      "a": "hana, dool, set, net, dasot, yasot, ilgop, yuhdup, ahop, yeul",
+      "points": [
+        "hana",
+        "dool",
+        "set",
+        "net",
+        "dasot",
+        "yasot",
+        "ilgop",
+        "yuhdup",
+        "ahop",
+        "yeul"
+      ]
+    },
+    {
+      "q": "Vilka 5 tävlingsgrenar finns inom TKD ITF",
+      "type": "long",
+      "a": "Kamp, mönster, krosstekniker, speciella tekniker, traditionell kamp",
+      "points": [
+        "kamp (sparring)",
+        "mönster",
+        "krosstekniker (kross)",
+        "speciella tekniker (spec)",
+        "traditionell kamp"
+      ]
+    },
+    {
+      "q": "Vilka olika ålderskategorier indelas tävlande i under tävlingar i Sverige",
+      "type": "long",
+      "a": "Yngre Miniorer (7-8), Miniorer (9-10), Kadetter (11-12), Yngre Juniorer (13-14), Juniorer (15-17), Seniorer (18->)",
+      "points": [
+        "Yngre Miniorer (7-8)",
+        "Miniorer (9-10)",
+        "Kadetter (11-12)",
+        "Yngre Juniorer (13-14)",
+        "Juniorer (15-17)",
+        "Seniorer (18->)"
+      ]
+    },
+    {
+      "q": "Vad är det för skillnad mellan kamptävling enligt A-klassregler och B-klassregler?",
+      "type": "long",
+      "a": "",
+      "points": [
+        "kamp (sparring)",
+        "mönster",
+        "krosstekniker (kross)",
+        "speciella tekniker (spec)",
+        "traditionell kamp"
+      ]
+    },
+    {
+      "q": "Vad är poängfördelningen i kamp enligt A-klassregler?",
+      "type": "long",
+      "a": "slag 1p mellan och hög sektion, spark 2p mellansektion, spark 3p hög sektion",
+      "points": [
+        "slag 1p mellan och hög sektion",
+        "spark 2p mellansektion",
+        "spark 3p hög sektion"
+      ]
+    },
+    {
+      "q": "Vad är poängfördelningen i kamp enligt B-klassregler?",
+      "type": "long",
+      "a": "slag 1p, spark 2p, snurrande spark 3p",
+      "points": [
+        "slag 1p",
+        "spark 2p",
+        "snurrande spark 3p"
+      ]
+    },
+    {
+      "q": "Vad betyder orden TAE, KWON, DO?",
+      "type": "long",
+      "a": "slag 1p, spark 2p, snurrande spark 3p",
+      "points": [
+        "slag 1p",
+        "spark 2p",
+        "snurrande spark 3p"
+      ]
+    },
+    {
+      "q": "Vad är Shoon Hwan Do (förklara)?",
+      "type": "long",
+      "a": "TKD-cirkeln, grundtekniker, sparring, mönster, självförsvar, redskapsträning",
+      "points": [
+        "TKD-cirkeln",
+        "grundtekniker",
+        "sparring", 
+        "mönster", 
+        "självförsvar", 
+        "redskapsträning"
       ]
     }
   ]
