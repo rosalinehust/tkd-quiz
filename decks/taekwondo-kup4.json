@@ -11,7 +11,9 @@
         "Hoppande omvänd sidspark",
         "Hoppande omvänd krokspark",
         "Omvänd sidspark följd av sidspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Niunja So Tora Yop Chagi/Yop Chagi'?",
@@ -21,7 +23,9 @@
         "Omvänd sidspark följd av sidspark",
         "Hoppande omvänd krokspark",
         "Omvänd sidspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Niunja So Twimyo Tora Goro Chagi'?",
@@ -31,7 +35,9 @@
         "Hoppande omvänd sidspark",
         "Omvänd sidspark",
         "Hoppande omvänd krokspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Niunja So Twimyo Tora Yop Chagi'?",
@@ -41,7 +47,9 @@
         "Omvänd sidspark",
         "Omvänd sidspark följd av sidspark",
         "Hoppande omvänd krokspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "4"
     },
     {
       "q": "Hur många rörelser har Won Hyo Tul?",
@@ -51,7 +59,9 @@
         "38 rörelser",
         "32 rörelser",
         "28 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "4"
     },
     {
       "q": "Hur många rörelser har Yul Gok Tul?",
@@ -61,7 +71,9 @@
         "32 rörelser",
         "28 rörelser",
         "38 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "4"
     },
     {
       "q": "Hur många rörelser har Joong Gun Tul?",
@@ -71,17 +83,21 @@
         "28 rörelser",
         "Omvänd sidspark",
         "38 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'I-jung Yop Chagi Kaunde/Nopunde'?",
-      "a": "50 st serier på varje ben med dubbel sidspark mitten / hög",
+      "a": "Dubbel sidspark mitten / hög (50 st serier på varje ben)",
       "choices": [
         "tår",
-        "50 st serier på varje ben med dubbel sidspark mitten / hög",
+        "Dubbel sidspark mitten / hög (50 st serier på varje ben)",
         "Rakt slag, 1 planka",
         "Omvänd sidspark"
-      ]
+      ],
+      "category": "Balans",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Ibo Matsogi'?",
@@ -91,7 +107,9 @@
         "Hoppande",
         "2 stegsparring, startar i L-ställning med guardblockering",
         "Kamp endast höga bentekniker"
-      ]
+      ],
+      "category": "Kamp",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Yaksok Matsogi - Goro Chagi'?",
@@ -101,7 +119,9 @@
         "Kamp endast höga bentekniker",
         "vända om",
         "2 stegsparring, startar i L-ställning med guardblockering"
-      ]
+      ],
+      "category": "Kamp",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Bal Jaju Matsogi'?",
@@ -111,7 +131,9 @@
         "Kamp endast höga bentekniker",
         "Omvänd sidspark, 1 planka",
         "2 stegsparring, startar i L-ställning med guardblockering"
-      ]
+      ],
+      "category": "Kamp",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Ap Joomuk Jirugi'?",
@@ -121,7 +143,9 @@
         "Hoppande spark rakt upp, axelhöjd",
         "Omvänd sidspark, 1 planka",
         "vertikal"
-      ]
+      ],
+      "category": "Krosstekniker",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Tora Yop Chagi'?",
@@ -131,7 +155,9 @@
         "solarplexus",
         "Omvänd sidspark, 1 planka",
         "Rakt slag, 1 planka"
-      ]
+      ],
+      "category": "Krosstekniker",
+      "level": "4"
     },
     {
       "q": "Vad innebär 'Twimyo Nopi Ap Chagi'?",
@@ -141,7 +167,9 @@
         "Rakt slag, 1 planka",
         "Omvänd sidspark, 1 planka",
         "Hoppande spark rakt upp, axelhöjd"
-      ]
+      ],
+      "category": "Krosstekniker",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Sewo'?",
@@ -151,7 +179,9 @@
         "solarplexus",
         "vertikal",
         "U-formad"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Digutja'?",
@@ -161,7 +191,9 @@
         "tår",
         "uppåt",
         "U-formad"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Myong chi'?",
@@ -171,7 +203,9 @@
         "tår",
         "pressande",
         "solarplexus"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Noolo'?",
@@ -181,7 +215,9 @@
         "pressande",
         "U-formad",
         "Hoppande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Hae san'?",
@@ -191,7 +227,9 @@
         "Hoppande",
         "lediga / slut för idag",
         "tår"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Twigi'?",
@@ -201,7 +239,9 @@
         "fritagning ur grepp",
         "Hoppande",
         "lediga / slut för idag"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Ollyo'?",
@@ -211,7 +251,9 @@
         "uppåt",
         "vertikal",
         "tår"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Balkut'?",
@@ -221,7 +263,9 @@
         "tår",
         "U-formad",
         "Hoppande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Jappyosul tae'?",
@@ -231,7 +275,9 @@
         "på egen tid",
         "U-formad",
         "vända om"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Dwiro tora'?",
@@ -241,7 +287,9 @@
         "fritagning ur grepp",
         "U-formad",
         "vända om"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad betyder 'Gorung aopsi'?",
@@ -251,7 +299,9 @@
         "på egen tid",
         "U-formad",
         "lediga / slut för idag"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad är 'Him Ui Wolli'?",
@@ -261,27 +311,62 @@
         "på egen tid",
         "Taekwon-Do cirkel",
         "Teori om kraft"
-      ]
+      ],
+      "category": "Teori",
+      "level": "4"
     },
     {
-      "q": "Vad är 'Kyun Hyung'?",
+      "q": "Vad betyder ordet 'Kyun Hyung'?",
       "a": "Jämnvikt (balans)",
       "choices": [
         "Jämnvikt (balans)",
         "Reaktionskraft",
         "Massa",
         "Andningskontroll"
-      ]
+      ],
+      "category": "Teori",
+      "level": "4"
     },
     {
-      "q": "Vad är 'Hohup Jojul'?",
+      "q": "Vad är 'Kyun Hyung' (förklara)?",
+      "a": "Balans är av yttersta vikt inom de flesta idrotter, inte minst inom TKD. Genom en välbalanserad kropp kan en utövare utföra effektiva och kraftfulla tekniker. I motsats så fås den obalancerade lätt på fall. Man ska stå i en ställning som är stabil och flexibel, både vid attack och försvar.\n\nFör att bibehålla bästa balans bör tyngdpunkten vara centrerad när vikten är jämt fördelad på benen. När man måste fördela kroppstyngden till en fot, bör den koncentreras till centrum av foten. Flexibilitet och knäfjädring är också viktigt för ha balans till snabba attack- och försvarstekniker.",
+      "type": "long",
+      "choices": [
+        "balans är viktig för att utföra effektiva och kraftfulla tekniker",
+        "stabil och flexibel ställning vid attack och försvar",
+        "tyngdpunkten bör vara centrerad när vikten är fördelad på benen",
+        "på en fot: vikten bör koncentreras på centrum av foten",
+        "flexibilitet och knäfjädring"
+      ],
+      "category": "Teori",
+      "level": "4"
+    },
+    {
+      "q": "Vad betyder ordet 'Hohup Jojul'?",
       "a": "Andningskontroll",
       "choices": [
         "Jämnvikt (balans)",
         "Reaktionskraft",
         "Koncentration",
         "Andningskontroll"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "4"
+    },
+    {
+      "q": "Vad är 'Hohup Jojul' (förklara)?",
+      "a": "Kontrollerad andning påverkar inte bara någons snabbhet och uthållighet utan även kroppens förmåga att ta emot slag samt ökar kraften i en attack.\nVid attack och försvar görs en hastig utanding som avbryts vid ögonblicket för kontakt. När andningen avbryts spänns musklerna i överkroppen vilket ger dig extra skydd samt ger dig extra kraft när du attackerar din motståndare.",
+      "type": "long",
+      "points": [
+        "kontrollerad andning",
+        "snabbhet",
+        "uthållighet",
+        "ta emot slag",
+        "ökar kraften",
+        "hastig utandning som avbryts som gör att musklerna spänns"
+      ],
+      "category": "Terminologi",
+      "level": "4"
     },
     {
       "q": "Vad är 'Moa Junbi Sogi B'?",
@@ -291,7 +376,22 @@
         "Stängd ställning B",
         "Låg ställning",
         "Korsande ställning"
-      ]
+      ],
+      "category": "Ställning",
+      "level": "4"
+    },
+    {
+      "q": "Förklara 'Moa Junbi Sogi B?",
+      "a": "Vänster hand täcker höger hand, ett finger på varje knoge och tummen bakom så att det liknar en kanelbulle. Händerna hålls ca 15 cm från naveln.",
+      "type": "long",
+      "points": [
+        "Vänster hand täcker höger hand",
+        "ett finger på varje knoge",
+        "tummen bakom så att det liknar en kanelbulle",
+        "Händerna hålls ca 15 cm från naveln"
+      ],
+      "category": "Ställning",
+      "level": "4"
     },
     {
       "q": "Vad är 'Dwitbal Sogi'?",
@@ -301,7 +401,9 @@
         "Fixerad ställning",
         "Låg ställning",
         "Korsande ställning"
-      ]
+      ],
+      "category": "Ställning",
+      "level": "4"
     },
     {
       "q": "Vad är 'Nachuo Sogi'?",
@@ -311,7 +413,109 @@
         "Böjd ställning",
         "Låg ställning",
         "Korsande ställning"
-      ]
+      ],
+      "category": "Ställning",
+      "level": "4"
+    },
+    {
+      "q": "Vad blev Choi Hong Hi utsedd till år 1959?",
+      "a": "1959 blev Choi Hong Hi utsedd till ordförande i det Koreanska Taekwon-Do Förbundet samt till vice befälhavare för II:a Armén Tae Gu. Tillsammans med sina bästa elever gjorde han en mängd av Taekwon-Do uppvisningar i många av de asiatiska länderna. Taekwon-Do teknikerna blev snabbt uppskattade för sin effektivitet.",
+      "type": "long",
+      "points": [
+        "ordförande i det Koreanska Taekwon-Do Förbundet",
+        "vice befälhavare för II:a Armén Tae Gu"
+      ],
+      "category": "Historia",
+      "level": "4"
+    },
+    {
+      "q": "Vad grundade Choi Hong Hi den 22 mars 1966?",
+      "a": "Den 22 mars grundade General Choi det Internationella Taekwon-Do Förbundet (ITF) med sitt huvudkontor i Seoul, Korea. Choi Hong Hi ägnade hela sitt liv åt spridningen av Taekwon-Do i världen med oavbrutna resor och uppvisningar.",
+      "type": "long",
+      "points": [
+        "Internationella Taekwon-Do Förbundet (ITF)",
+        "huvudkontor i Seoul, Korea"
+      ],
+      "category": "Historia",
+      "level": "4"
+    },
+    {
+      "q": "Vem är Joong Gun Tul uppkallad efter?",
+      "a": "Ahn Joong Gun var namnet på en koreansk patriot som avrättade den första japanska generalguvernören (Itō Hirobumi) i det av Japan ockuperade Korea.",
+      "type": "long",
+      "points": [
+        "Ahn Joong Gun",
+        "koreansk patriot",
+        "avrättade den första japanska generalguvernören"
+      ],
+      "category": "Mönster",
+      "level": "4"
+    },
+    {
+      "q": "Vad står dom 32 rörelse i Joong Gun Tul för?",
+      "a": "De 32 rörelserna symboliserar Ahn's ålder när han blev dödad av ockupationsmakten (Japan) i fängelset Lui Shung (Kina) år 1910.",
+      "type": "long",
+      "points": [
+        "Åhn's ålder när han dödades",
+        "dödades av ockupationsmakten i fängelset Lui Shung ",
+        "avrättade den första japanska generalguvernören"
+      ],
+      "category": "Mönster",
+      "level": "4"
+    },
+    {
+      "q": "Förklara Dwitbal Sogi",
+      "a": "Bakrebens ställning har 90% vikt på det bakre benet. Detta gör att ställningen lämpar sig för attack och försvarstekniker med det främre benet.\n\nStällningen är en axel lång från bakre häl till främre tå. Bakfoten är vriden 15 grader innåt. Framfoten är vriden 25 grader innåt och man har endast främre trampdyna i marken mycket lätt.\n\nMan böjer det bakre benet tills knät går över tårna. Hälarna är i linje med varandra.\n\nI alla tekniker har man överkroppen i vriden position.",
+      "type": "long",
+      "points": [
+        "Bakrebens ställning",
+        "90% vikt på bakre benet",
+        "lämpar sig för attack och försvarstekniker med det främre benet",
+        "en axel lång från bakre häl till främre tå",
+        "bakfoten är vriden 15 gråder innåt",
+        "framfoten är vriden 25 grader innåt",
+        "bara främre trampdyna mycket lätt på marken",
+        "bakre ben är böjd",
+        "knät går över tårna",
+        "hälarna är i linje med varandra",
+        "överkroppen i vriden position"
+      ],
+      "category": "Ställning",
+      "level": "4"
+    },
+    {
+      "q": "Förklara Nachuo Sogi",
+      "a": "Låg ställning är precis som gående ställning (gunnun sogi) fast den är två axlar lång från tå till tå",
+      "type": "long",
+      "points": [
+        "Låg ställning",
+        "som gående ställning (gunnun sogi)",
+        "2 axlar lång (från tå till tå)",
+        "bakre benet ska vara helt rakt",
+        "bakfoten ska vara vinklad 25 grader utåt",
+        "främre benet skall var lätt böjt och foten pekar rakt fram",
+        "vikten är jämt fördelad på båda fötterna",
+        "överkroppen kan vara riktad rakt fram (full facing) eller vinklad 45 grader åt sidan (half facing)"
+      ],
+      "category": "Ställning",
+      "level": "4"
+    },
+    {
+      "q": "Förklara Nachuo Sogi",
+      "a": "Låg ställning är precis som gående ställning (gunnun sogi) fast den är två axlar lång från tå till tå",
+      "type": "long",
+      "points": [
+        "Låg ställning",
+        "som gående ställning (gunnun sogi)",
+        "2 axlar lång (från tå till tå)",
+        "bakre benet ska vara helt rakt",
+        "bakfoten ska vara vinklad 25 grader utåt",
+        "främre benet skall var lätt böjt och foten pekar rakt fram",
+        "vikten är jämt fördelad på båda fötterna",
+        "överkroppen kan vara riktad rakt fram (full facing) eller vinklad 45 grader åt sidan (half facing)"
+      ],
+      "category": "Ställning",
+      "level": "4"
     }
   ]
 }

@@ -20,12 +20,22 @@ export function shuffle(list) {
   return a;
 }
 
-export function record(deckId, card, i, correct) {
+/** result: true (got it), false (missed), or 'partial' (long cards: knew some of it). */
+export function record(deckId, card, i, result) {
   const data = load();
   const k = keyFor(deckId, card, i);
-  const box = correct ? Math.min(5, (data[k]?.box ?? 1) + 1) : 1;
-  // A miss comes back in 10 minutes; a hit waits according to its new box.
-  data[k] = { box, due: Date.now() + (correct ? INTERVAL_DAYS[box] * DAY : 10 * 60_000) };
+  const prev = data[k]?.box ?? 1;
+  if (result === 'partial') {
+    // Drop one box and review again on that box's schedule.
+    const box = Math.max(1, prev - 1);
+    data[k] = { box, due: Date.now() + Math.max(INTERVAL_DAYS[box], 1) * DAY };
+  } else if (result) {
+    const box = Math.min(5, prev + 1);
+    data[k] = { box, due: Date.now() + INTERVAL_DAYS[box] * DAY };
+  } else {
+    // A miss comes back in 2 minutes.
+    data[k] = { box: 1, due: Date.now() + 2 * 60_000 };
+  }
   save(data);
 }
 

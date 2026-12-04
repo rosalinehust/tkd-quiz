@@ -11,7 +11,9 @@
         "Hoppande krokspark",
         "Omvänd krokspark",
         "Hoppande krokspark åt sidan"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "5"
     },
     {
       "q": "Vad innebär 'Niunja So Tora Goro Chagi' (Bal Gisool (Bentekniker))?",
@@ -21,7 +23,9 @@
         "Hoppande krokspark åt sidan",
         "Krokspark",
         "Hoppande krokspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "5"
     },
     {
       "q": "Vad innebär 'Annun So Twimyo Goro Chagi' (Bal Gisool (Bentekniker))?",
@@ -31,7 +35,9 @@
         "Omvänd krokspark",
         "Hoppande krokspark",
         "Hoppande krokspark åt sidan"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "5"
     },
     {
       "q": "Vad innebär 'Niunja So Twimyo Goro Chagi' (Bal Gisool (Bentekniker))?",
@@ -41,7 +47,9 @@
         "Hoppande krokspark åt sidan",
         "Krokspark",
         "Hoppande krokspark"
-      ]
+      ],
+      "category": "Bentekniker",
+      "level": "5"
     },
     {
       "q": "Hur många rörelser har Do San Tul?",
@@ -51,7 +59,9 @@
         "38 rörelser",
         "28 rörelser",
         "24 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
       "q": "Hur många rörelser har Won Hyo Tul?",
@@ -61,7 +71,9 @@
         "Redskapsträning",
         "38 rörelser",
         "24 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
       "q": "Hur många rörelser har Yul Gok Tul?",
@@ -71,47 +83,57 @@
         "knä",
         "28 rörelser",
         "38 rörelser"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Goro Chagi' (Balans)?",
+      "q": "Vad innebär 'Goro Chagi'?",
       "a": "50 st kroksparkar med varje ben",
       "choices": [
         "knytnäve",
         "50 st kroksparkar med varje ben",
         "3 stegsparring, startar i gående ställning med låg blockering",
         "duckande"
-      ]
+      ],
+      "category": "Balans",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Sambo Matsogi' (Matsogi (Kamp))?",
+      "q": "Vad innebär 'Sambo Matsogi'?",
       "a": "3 stegsparring, startar i gående ställning med låg blockering",
       "choices": [
         "3 stegsparring, startar i gående ställning med låg blockering",
         "stoppande",
         "Rundspark (1 planka)",
         "\"Följa John\" yxsparkar (1 min)"
-      ]
+      ],
+      "category": "Kamp",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Yaksok Matsogi - Naeryo Chagi' (Matsogi (Kamp))?",
+      "q": "Vad innebär 'Yaksok Matsogi - Naeryo Chagi'?",
       "a": "\"Följa John\" yxsparkar (1 min)",
       "choices": [
         "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\"",
         "3 stegsparring, startar i gående ställning med låg blockering",
         "Rundspark (1 planka)",
         "\"Följa John\" yxsparkar (1 min)"
-      ]
+      ],
+      "category": "Kamp",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Dollyo Chagi' (Kyok Pa (Krosstekniker))?",
+      "q": "Vad innebär 'Dollyo Chagi'?",
       "a": "Rundspark (1 planka)",
       "choices": [
         "lärd",
         "Reaktionskraft",
         "Hoppande krokspark",
         "Rundspark (1 planka)"
-      ]
+      ],
+      "category": "Krosstekniker",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Doo'?",
@@ -121,7 +143,9 @@
         "krok",
         "dubbel",
         "knä"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Palkup'?",
@@ -131,7 +155,9 @@
         "krok",
         "armbåge",
         "glidande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Dwitkumchi'?",
@@ -141,7 +167,9 @@
         "stoppande",
         "knä",
         "hål"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Sondabak'?",
@@ -151,7 +179,9 @@
         "Omvänd",
         "handflata",
         "krok"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Joomuk'?",
@@ -161,7 +191,9 @@
         "krok",
         "dubbel",
         "knytnäve"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Moorup'?",
@@ -171,7 +203,9 @@
         "hål",
         "dubbel",
         "knä"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Kyocha'?",
@@ -181,7 +215,9 @@
         "X, korsande",
         "krok",
         "knä"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Golcho'?",
@@ -191,7 +227,9 @@
         "glidande",
         "armbåge",
         "X, korsande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Tora'?",
@@ -201,7 +239,9 @@
         "dubbel",
         "hål",
         "Omvänd"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Pihamo'?",
@@ -211,7 +251,9 @@
         "knytnäve",
         "armbåge",
         "handflata"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Mikulgi'?",
@@ -221,7 +263,9 @@
         "duckande",
         "hål",
         "glidande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad betyder 'Momchau'?",
@@ -231,7 +275,9 @@
         "X, korsande",
         "Omvänd",
         "glidande"
-      ]
+      ],
+      "category": "Terminologi",
+      "level": "5"
     },
     {
       "q": "Vad är Yul Gok Tul pseudonym för?",
@@ -241,7 +287,9 @@
         "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\"",
         "lärd",
         "dubbel"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
       "q": "Vad står de 38 rörelser i Yul Gok för?",
@@ -251,7 +299,9 @@
         "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\"",
         "De 38 teknikerna symboliserar hans födelseort på den 38:e breddgraden",
         "lärd"
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
       "q": "Vad betyder diagrammet av Yul Gok Tul?",
@@ -261,27 +311,33 @@
         "Omvänd",
         "De 38 teknikerna symboliserar hans födelseort på den 38:e breddgraden",
         "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\""
-      ]
+      ],
+      "category": "Mönster",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Bandong Ryok' (Him Ui Wolli (Teori om kraft))?",
+      "q": "Vad innebär 'Bandong Ryok'?",
       "a": "Reaktionskraft",
       "choices": [
         "Koncentration",
         "24 rörelser",
         "hål",
         "Reaktionskraft"
-      ]
+      ],
+      "category": "Teori",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Jip Joong' (Him Ui Wolli (Teori om kraft))?",
+      "q": "Vad innebär 'Jip Joong'?",
       "a": "Koncentration",
       "choices": [
         "Koncentration",
         "Reaktionskraft",
         "50 st kroksparkar med varje ben",
         "\"Följa John\" yxsparkar (1 min)"
-      ]
+      ],
+      "category": "Teori",
+      "level": "5"
     },
     {
       "q": "Vad innebär 'Dallyon'?",
@@ -291,17 +347,21 @@
         "Reaktionskraft",
         "Redskapsträning",
         "1 rond kroksparkar"
-      ]
+      ],
+      "category": "Redskapsträning",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Goro Chagi' (Dallyon)?",
+      "q": "Vad innebär 'Goro Chagi'?",
       "a": "1 rond kroksparkar",
       "choices": [
         "Reaktionskraft",
         "1 rond kroksparkar",
         "armbåge",
         "Redskapsträning"
-      ]
+      ],
+      "category": "Redskapsträning",
+      "level": "5"
     },
     {
       "q": "Vad innebär 'Kyocha Sogi' (Sogi)?",
@@ -311,17 +371,21 @@
         "X, korsande",
         "Korsande ställning",
         "Koncentration"
-      ]
+      ],
+      "category": "Ställning",
+      "level": "5"
     },
     {
-      "q": "Vad innebär 'Narani Sogi (Hosin Sul - Attack)' (Hosin Sul (Självförsvar))?",
+      "q": "Vad innebär 'Narani Sogi (Hosin Sul - Attack)'?",
       "a": "grepp mot kroppen, bakifrån under armarna",
       "choices": [
         "grepp mot kroppen, bakifrån under armarna",
         "glidande",
         "Reaktionskraft",
         "\"Följa John\" yxsparkar (1 min)"
-      ]
+      ],
+      "category": "Självförsvar",
+      "level": "5"
     }
   ]
 }
