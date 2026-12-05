@@ -12,6 +12,13 @@
   let typed = $state(''); // long cards: the learner's own attempt
   let checked = $state([]); // long cards: key points they say they covered
   let turn = $state(0); // changes every card, so a re-queued card still resets its widgets
+  
+  const current = $derived(queue[0]);
+  const long = $derived(current ? isLongCard(current.card) : false);
+  const mc = $derived(current ? isMcCard(current.card) : false);
+
+  const FLIP_MS = 450;
+  let busy = false;
 
   function resetCard() {
     flipped = false;
@@ -29,22 +36,34 @@
   }
   start();
 
-  const current = $derived(queue[0]);
-  const long = $derived(current ? isLongCard(current.card) : false);
-  const mc = $derived(current ? isMcCard(current.card) : false);
 
   // result: true (got it), false (again), 'partial' (long cards only)
   function answer(result) {
+    if (busy) return;
     const item = queue[0];
     record(deck.id, item.card, item.i, result);
-    // A miss goes to the back of this session's queue.
-    queue = result === false ? [...queue.slice(1), item] : queue.slice(1);
-    if (result !== false) done += 1;
-    resetCard();
-  }
+
+    const swap = () => {
+      // A miss goes to the back of this session's queue.
+      queue = result === false ? [...queue.slice(1), item] : queue.slice(1);
+      if (result !== false) { done +=1; }
+      resetCard();
+      busy = false;
+    }
+
+    // Turn a flipped card face-down first, then swap in the next one
+    const reduceMotion = window.matchMedia?.('(preferse-reduced-motion: reduce)').matches;
+    if (flipped && !long && !mc && !reduceMotion) {
+      busy = true;
+      flipped = false;
+      setTimeout(swap, FLIP_MS);
+    } else {
+      swap();
+    }
+  } 
 
   function onkey(e) {
-    if (!current) return;
+    if (!current || busy) return;
     // Never hijack keys while the learner is typing an answer.
     if (e.target instanceof Element && e.target.closest('textarea, input')) return;
     const onButton = e.target instanceof Element && e.target.closest('button');
