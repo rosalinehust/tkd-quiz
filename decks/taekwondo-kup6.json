@@ -1,0 +1,393 @@
+{
+  "id": "taekwondo-kup6",
+  "title": "Kup 6",
+  "description": "",
+  "cards": [
+    {
+      "q": "Vad är 'Niunja So Bakuro Naeryo Chagi'",
+      "a": "Yxspark inifrån och ut",
+      "choices": [
+        "Yxspark utifrån och in",
+        "Hoppande yxspark, \"saxande\"",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Bentekniker",
+      "level": "6"
+    },
+    {
+      "q": "Vad är 'Niunja So Anuro Naeryo Chagi'",
+      "a": "Yxspark utifrån och in",
+      "choices": [
+        "Yxspark utifrån och in",
+        "Hoppande yxspark, \"saxande\"",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Bentekniker",
+      "level": "6"
+    },
+    {
+      "q": "Vad är 'Niunja So Twimyo Bakuro Naeryo Chagi'",
+      "a": "Hoppande yxspark, \"saxande\"",
+      "choices": [
+        "Yxspark utifrån och in",
+        "Hoppande yxspark, \"saxande\"",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Bentekniker",
+      "level": "6"
+    },
+    {
+      "q": "Vad är 'Niunja So Twimyo Anuro Naeryo Chagi'",
+      "a": "Hoppande yxspark, \"saxande\"",
+      "choices": [
+        "Yxspark utifrån och in",
+        "Hoppande yxspark, \"saxande\"",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Bentekniker",
+      "level": "6"
+    },
+    {
+      "q": "Hur många rörelser har Dan Gun Tul?",
+      "a": "21 rörelser",
+      "choices": [
+        "21 rörelser",
+        "38 rörelser",
+        "28 rörelser",
+        "24 rörelser"
+      ],
+      "category": "Mönster",
+      "level": "6"
+    },
+    {
+      "q": "Hur många rörelser har Do San Tul?",
+      "a": "24 rörelser",
+      "choices": [
+        "32 rörelser",
+        "21 rörelser",
+        "28 rörelser",
+        "24 rörelser"
+      ],
+      "category": "Mönster",
+      "level": "6"
+    },
+    {
+      "q": "Hur många rörelser har Won Hyo Tul?",
+      "a": "28 rörelser",
+      "choices": [
+        "32 rörelser",
+        "21 rörelser",
+        "28 rörelser",
+        "24 rörelser"
+      ],
+      "category": "Mönster",
+      "level": "6"
+    },
+    {
+      "q": "Vad innebär 'Naeryo Chagi'?",
+      "a": "Yxsparkar (50st med varje ben)",
+      "choices": [
+        "Yxsparkar (50st med varje ben)",
+        "Kroksparkar (50 st med varje ben)",
+        "3 stegsparring, startar i gående ställning med låg blockering",
+        "Rundspark (1 planka)"
+      ],
+      "category": "Balans",
+      "level": "6"
+    },
+    {
+      "q": "Vad innebär 'Sambo Matsogi'?",
+      "a": "3 stegsparring, startar i gående ställning med låg blockering",
+      "choices": [
+        "3 stegsparring, startar i gående ställning med låg blockering",
+        "Kroksparkar (50 st med varje ben)",
+        "Rundspark (1 planka)",
+        "\"Följa John\" yxsparkar (1 min)"
+      ],
+      "category": "Kamp",
+      "level": "6"
+    },
+    {
+      "q": "Vad innebär 'Yaksok Matsogi - Dollyo Chagi'?",
+      "a": "\"Följa John\" rundsparkar (1 min)",
+      "choices": [
+        "3 stegsparring, startar i gående ställning med låg blockering",
+        "\"Följa John\" rundsparkar (1 min)",
+        "Rundspark (1 planka)",
+        "\"Följa John\" yxsparkar (1 min)"
+      ],
+      "category": "Kamp",
+      "level": "6"
+    },
+    {
+      "q": "Vad innebär 'Yop Sonkal Tarigi'?",
+      "a": "Knivhandslag åt sidan (1 planka)",
+      "choices": [
+        "3 stegsparring, startar i gående ställning med låg blockering",
+        "\"Följa John\" rundsparkar (1 min)",
+        "Rundspark (1 planka)",
+        "Knivhandslag åt sidan (1 planka)"
+      ],
+      "category": "Krosstekniker",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Anuro'?",
+      "a": "innåtgående",
+      "choices": [
+        "duckande",
+        "krok",
+        "innåtgående",
+        "knä"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Dolmya'?",
+      "a": "cirkulär",
+      "choices": [
+        "duckande",
+        "cirkulär",
+        "innåtgående",
+        "glidande"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Goro'?",
+      "a": "krokande",
+      "choices": [
+        "duckande",
+        "krokande",
+        "stoppande",
+        "glidande"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Mori'?",
+      "a": "huvud",
+      "choices": [
+        "bröst",
+        "måge",
+        "tå",
+        "huvud"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Gasum'?",
+      "a": "bröst",
+      "choices": [
+        "bröst",
+        "måge",
+        "tå",
+        "huvud"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Bokboo'?",
+      "a": "måge",
+      "choices": [
+        "häl",
+        "måge",
+        "tå",
+        "handflata"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Hong'?",
+      "a": "röd",
+      "choices": [
+        "röd",
+        "blå",
+        "svart",
+        "lila"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Chong'?",
+      "a": "blå",
+      "choices": [
+        "gul",
+        "blå",
+        "röd",
+        "grön"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Sung'?",
+      "a": "vinnare",
+      "choices": [
+        "Coach",
+        "domare",
+        "förlorare",
+        "vinnare"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Ju ui'?",
+      "a": "varning",
+      "choices": [
+        "grattis",
+        "varning",
+        "färdiga",
+        "vinnare"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Sooryon'?",
+      "a": "träning",
+      "choices": [
+        "träning",
+        "kamp",
+        "lediga",
+        "tvilling"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad betyder 'Matsogi'?",
+      "a": "kamp",
+      "choices": [
+        "ställning",
+        "kamp",
+        "blockering",
+        "slag"
+      ],
+      "category": "Terminologi",
+      "level": "6"
+    },
+    {
+      "q": "Vad hände 1948 med General Choi Hong Hi?",
+      "a": "1948 vlev Choi Hong Hi, redan som överste, utsedd till huvudinstruktör för självförsvarsträning i den amerikanska militärpolisskolan. Kort därefter reste han till USA för att studera på den militärhögskolan.",
+      "type": "long",
+      "points": [
+        "Choi Hong Hi blev utsedd till huvudinstruktör för självförsvarsträning i den amerikanska militärpolisskolan",
+        "reste till USA",
+        "skulle studera på den militärhögskolan"
+      ],
+      "category": "Historia",
+      "level": "6"
+    },
+    {
+      "q": "Förklara Dallyon från Soonhwan Do (Taekwon-Do cirkeln)",
+      "a": "Dallyon - redskapsträning. Ett viktig hjälpmedel i Taekwon-Do träningen är redskapsträning med t.ex. mittsar, säck, hopprep, m.m.\n\nRedskapsträningen utvecklar teknik, kondition, uthållighet, styrka, snabbhet och precision.",
+      "type": "long",
+      "points": [
+        "redskapsträning",
+        "viktig hjälpmedel i träningen",
+        "med t.ex. mittsar, säck, hopprep, m.m.",
+        "Redskapsträningen utvecklar teknik, kondition, uthållighet, styrka, snabbhet och precision"
+      ],
+      "category": "Teori",
+      "level": "6"
+    },
+    {
+      "q": "Förklara Hosin Sul från Soonhwan Do (Taekwon-Do cirkeln)",
+      "a": "Hosin Sul - självförsvar. Förberedande träning för kamp i en riktig självförsvarssituation. I träningen ingår bl.a. fritagning ur grep, kast, fall och försvar mot en beväpnad motståndare.",
+      "type": "long",
+      "points": [
+        "självförsvar",
+        "Förberedande träning för kamp i en riktig självförsvarssituation",
+        "fritagning ur grep",
+        "kast och fall",
+        "försvar mot en beväpnad motståndare"
+      ],
+      "category": "Teori",
+      "level": "6"
+    },
+    {
+      "q": "Vad symboliserar grönt bälte",
+      "a": "Grönt bälte symboliserar utvecklingen av växten när skickligheten i träningen utvecklas.",
+      "type": "long",
+      "points": [
+        "utvecklingen av växten",
+        "skickligare i träningen"
+      ],
+      "category": "Teori",
+      "level": "6"
+    },
+    {
+      "q": "Vem var Won Hyo?",
+      "a": "Won-Hyo var den munk som introducerade Buddhismen i Korea under Silladynastin år 686",
+      "type": "long",
+      "points": [
+        "munk",
+        "introducerade buddhismen i Korea",
+        "Silladynasti år 686"
+      ],
+      "category": "Mönster",
+      "level": "6"
+    },
+    {
+      "q": "Vad är Gooburyo Sugi A",
+      "a": "Böjd ställning",
+      "choices": [
+        "Fixerad ställning",
+        "Låg ställning",
+        "Böjd ställning",
+        "Korsande ställning"
+      ],
+      "category": "Ställning",
+      "level": "6"
+    },
+    {
+      "q": "Förklara Gooburyo Sugi A",
+      "a": "Förberedande ställning för sidspark.\n\nStödbenet är från början rakt. När man drar upp det motsatta benet så böjer man stödbenet. Det motsatta benet som förbereds för sidsparken för sidsparken dras upp så att hälen är höjd med knät. Det är viktigt att fotbladet är parallelt med golvet, tårna skall inte peka neråt.",
+      "type": "long",
+      "points": [
+        "Förberedande ställning för sidspark"
+      ],
+      "category": "Ställning",
+      "level": "6"
+    }
+    ,
+    {
+      "q": "Förklara Gojung Sogi",
+      "a": "Fixerad ställning är precis som L-ställning förutom följande:\nLängden är en och en halv axel lång från tå till tå vilket gör att ställningen är en halv fot längre än L-ställningen.\n\nVikten är jämt fördelad på båda fötterna.",
+      "type": "long",
+      "points": [
+        "Fixerad ställning",
+        "som L-ställning men en halv fot längre",
+        "Vikten är jämt fördelad på båda fötterna"
+      ],
+      "category": "Ställning",
+      "level": "6"
+    },
+    {
+      "q": "Förklara 'Moa Junbi Sogi A'",
+      "a": "Vänster hand täcker höger hand, ett finger på varje knoge och tummen bakom så att det liknar en kanelbulle. Händerna hålls ca 30 cm från munnen.",
+      "type": "long",
+      "points": [
+        "Vänster hand täcker höger hand",
+        "ett finger på varje knoge",
+        "tummen bakom så att det liknar en kanelbulle",
+        "Händerna hålls ca 30 cm från munnen"
+      ],
+      "category": "Ställning",
+      "level": "6"
+    }
+  ]
+}

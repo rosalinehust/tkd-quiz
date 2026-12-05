@@ -331,7 +331,7 @@
       "q": "Vad är 'Kyun Hyung' (förklara)?",
       "a": "Balans är av yttersta vikt inom de flesta idrotter, inte minst inom TKD. Genom en välbalanserad kropp kan en utövare utföra effektiva och kraftfulla tekniker. I motsats så fås den obalancerade lätt på fall. Man ska stå i en ställning som är stabil och flexibel, både vid attack och försvar.\n\nFör att bibehålla bästa balans bör tyngdpunkten vara centrerad när vikten är jämt fördelad på benen. När man måste fördela kroppstyngden till en fot, bör den koncentreras till centrum av foten. Flexibilitet och knäfjädring är också viktigt för ha balans till snabba attack- och försvarstekniker.",
       "type": "long",
-      "choices": [
+      "points": [
         "balans är viktig för att utföra effektiva och kraftfulla tekniker",
         "stabil och flexibel ställning vid attack och försvar",
         "tyngdpunkten bör vara centrerad när vikten är fördelad på benen",
@@ -515,6 +515,18 @@
         "överkroppen kan vara riktad rakt fram (full facing) eller vinklad 45 grader åt sidan (half facing)"
       ],
       "category": "Ställning",
+      "level": "4"
+    },
+    {
+      "q": "Ge ett exempel för \"Långsam rörelse\"",
+      "a": "Långsamt uförande av teknik med en långsam utandning. Exempel i Joong Gun Tul teknik nr 30",
+      "type": "long",
+      "points": [
+        "Långsamt uförande av teknik",
+        "långsam utandning",
+        "Joong Gun Tul teknik nr 30"
+      ],
+      "category": "Teknik",
       "level": "4"
     }
   ]

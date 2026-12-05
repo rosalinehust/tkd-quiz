@@ -4,7 +4,7 @@
   "description": "",
   "cards": [
     {
-      "q": "Vad innebär 'Niumja So Goro Chagi' (Bal Gisool (Bentekniker))?",
+      "q": "Vad innebär 'Niumja So Goro Chagi'?",
       "a": "Krokspark",
       "choices": [
         "Krokspark",
@@ -16,7 +16,7 @@
       "level": "5"
     },
     {
-      "q": "Vad innebär 'Niunja So Tora Goro Chagi' (Bal Gisool (Bentekniker))?",
+      "q": "Vad innebär 'Niunja So Tora Goro Chagi'?",
       "a": "Omvänd krokspark",
       "choices": [
         "Omvänd krokspark",
@@ -28,7 +28,7 @@
       "level": "5"
     },
     {
-      "q": "Vad innebär 'Annun So Twimyo Goro Chagi' (Bal Gisool (Bentekniker))?",
+      "q": "Vad innebär 'Annun So Twimyo Goro Chagi'?",
       "a": "Hoppande krokspark åt sidan",
       "choices": [
         "Krokspark",
@@ -40,7 +40,7 @@
       "level": "5"
     },
     {
-      "q": "Vad innebär 'Niunja So Twimyo Goro Chagi' (Bal Gisool (Bentekniker))?",
+      "q": "Vad innebär 'Niunja So Twimyo Goro Chagi'?",
       "a": "Hoppande krokspark",
       "choices": [
         "Omvänd krokspark",
@@ -55,7 +55,7 @@
       "q": "Hur många rörelser har Do San Tul?",
       "a": "24 rörelser",
       "choices": [
-        "lärd",
+        "32 rörelser",
         "38 rörelser",
         "28 rörelser",
         "24 rörelser"
@@ -68,7 +68,7 @@
       "a": "28 rörelser",
       "choices": [
         "28 rörelser",
-        "Redskapsträning",
+        "32 rörelser",
         "38 rörelser",
         "24 rörelser"
       ],
@@ -80,7 +80,7 @@
       "a": "38 rörelser",
       "choices": [
         "24 rörelser",
-        "knä",
+        "36 rörelser",
         "28 rörelser",
         "38 rörelser"
       ],
@@ -89,10 +89,10 @@
     },
     {
       "q": "Vad innebär 'Goro Chagi'?",
-      "a": "50 st kroksparkar med varje ben",
+      "a": "Kroksparkar (50 st med varje ben)",
       "choices": [
         "knytnäve",
-        "50 st kroksparkar med varje ben",
+        "Kroksparkar (50 st med varje ben)",
         "3 stegsparring, startar i gående ställning med låg blockering",
         "duckande"
       ],
@@ -161,12 +161,12 @@
     },
     {
       "q": "Vad betyder 'Dwitkumchi'?",
-      "a": "hål",
+      "a": "häl",
       "choices": [
         "knytnäve",
         "stoppande",
         "knä",
-        "hål"
+        "häl"
       ],
       "category": "Terminologi",
       "level": "5"
@@ -200,7 +200,7 @@
       "a": "knä",
       "choices": [
         "stoppande",
-        "hål",
+        "häl",
         "dubbel",
         "knä"
       ],
@@ -237,7 +237,7 @@
       "choices": [
         "handflata",
         "dubbel",
-        "hål",
+        "häl",
         "Omvänd"
       ],
       "category": "Terminologi",
@@ -261,7 +261,7 @@
       "choices": [
         "dubbel",
         "duckande",
-        "hål",
+        "häl",
         "glidande"
       ],
       "category": "Terminologi",
@@ -321,7 +321,7 @@
       "choices": [
         "Koncentration",
         "24 rörelser",
-        "hål",
+        "häl",
         "Reaktionskraft"
       ],
       "category": "Teori",
@@ -364,7 +364,7 @@
       "level": "5"
     },
     {
-      "q": "Vad innebär 'Kyocha Sogi' (Sogi)?",
+      "q": "Vad betyder 'Kyocha Sogi'?",
       "a": "Korsande ställning",
       "choices": [
         "armbåge",
@@ -385,6 +385,91 @@
         "\"Följa John\" yxsparkar (1 min)"
       ],
       "category": "Självförsvar",
+      "level": "5"
+    },
+    {
+      "q": "Förklara 'Bandong Ryok'?",
+      "a": "För varje kraft finns det en motriktad kraft. En motståndare som rusar mot dig kan stoppas av ett förhållandevis lätt slag. Kraften din motståndare träffas av är summan av hans rörelseenergi och kraften i ditt slag. Dessa båda krafter resulterar i en omfattande mängd energi.\n\nEn annan reaktionskraft skapar utövaren själv. Ett högerslag får ökad styrka av reaktionskraften från vänsterhanden som samtidigt förs till höften.",
+      "type": "long",
+      "points": [
+        "Verkan och motverkan: För varje kraft finns det en lika stark kraft som verkar i motsatt riktning",
+        "Motståndarens rörelse: Den totala slagkraften som träffar en anfallande motståndare är summan av ditt slag och motståndarens egen rörelseenergi",
+        "Egen reaktionskraft: Du kan öka styrkan i ett slag genom att samtidigt dra den andra handen bakåt mot höften"
+      ],
+      "category": "Teori",
+      "level": "5"
+    },
+    {
+      "q": "Förklara 'Jip Joong'?",
+      "a": "Genom att rikta en attack mot en liten punkt koncentreras kraften och dess effekt. När man utför en attack använder man sig därför av en så liten yta som möjligt t.ex. knogar, handkant, fotkant eller häl.\n\nKraften koncentreras även i tid. När man t.ex. utför ett slag byggs kfraften upp gradvis man använder inte mycket kraft för att påbörja rörelsen men man släpper loss all sin kraft i det ögonblick slaget träffar sitt mål.\n\nSammanfattningsvis kan man konstatera att kraften ska koncentreras till en liten yta och ett litet ögonblick i tid för att uppnå bästa resultat.",
+      "type": "long",
+      "points": [
+        "Koncentration i yta: Genom att träffa med en så liten kroppsyta som möjligt (t.ex. knogar eller häl) ökar kraftens effekt.",
+        "Koncentration i tid: Kraften byggs upp gradvis under rörelsen och släpps loss maximalt i exakt det ögonblick då slaget träffar.",
+        "Bäst effekt uppnås när all kraft samlas på en liten punkt under ett kort ögonblick."
+      ],
+      "category": "Teori",
+      "level": "5"
+    },
+    {
+      "q": "Vad innebär 'Kyocha Sogi' (förklara)?",
+      "a": "I hoppande rörelse korsas den ena foten bakom den andra.\nBöj båda knäna med den mesta av kroppsvikten på det främre benet, ca 90%.\nTeknikerna utförs i framåt, åt sidan eller i vriden position.",
+      "type": "long",
+      "points": [
+        "hoppande rörelse",
+        "ena foten korsas bakom den andra",
+        "båda knäna böjda",
+        "mesta kroppsvikten på främre benet (90%)",
+        "Teknikerna utförs i framåt, åt sidan eller i vriden position."
+      ],
+      "category": "Ställning",
+      "level": "5"
+    },
+    {
+      "q": "Ge ett exempel för \"Ihopsatt rörelse\"",
+      "a": "Teknikerna kopplade i en enda följd med en förlängd utandning med bestämt slut. Exempel i Yul Gok Tul teknik nr 16-17.",
+      "type": "long",
+      "points": [
+        "Teknikerna kopplade i en enda följd",
+        "förlängd utandning med bestämt slut",
+        "Yul Gok Tul teknik nr 16-17"
+      ],
+      "category": "Teknik",
+      "level": "5"
+    },
+    {
+      "q": "Vad gjorde Choi Hong Hi i september 1953",
+      "a": "I september 1953 bildade general Choi Hong Hi den 29 infanteri divisionen i Syd Korea. Denna blev känd som Ik Keu Division eller \"Knytnävs divisionen\" där general Choi och hans instruktörer lärde sina soldater den nya kampkonsten.",
+      "type": "long",
+      "points": [
+        "bildade den 29 infanteri divisionen i Syd Korea",
+        "Ik Keu Division eller \"Knytnävs divisionen\"",
+        "lärde sina soldater den nya kampkonsten"
+      ],
+      "category": "Historia",
+      "level": "5"
+    },
+    {
+      "q": "Vad gjorde Choi Hong Hi 1954",
+      "a": "1954 startade Choi tillsammans med en av sina medarbetare, Nam Tae Hi, systematiseringen av tekniker, träningsmetoder samt moraliska och filosofiska principer i sin kampkonstskola som hette Oh Do Kwan.",
+      "type": "long",
+      "points": [
+        "startade systematiseringen av tekniker, träningsmetoder samt moraliska och filosofiska principer",
+        "i sin kampkonstskola (Oh Do Kwan)",
+        "tillsammans med Nam Tae Hi"
+      ],
+      "category": "Historia",
+      "level": "5"
+    },
+    {
+      "q": "Vad hände 1955",
+      "a": "1955 använde man för första gången officiellt namnet TAEKWON-DO. Genom många uppvisningar i Korea och i världen började man introducera den nya kampkonsten",
+      "type": "long",
+      "points": [
+        "namnet TAEKWON-DO används officiellt för första gången",
+        "uppvisningar i Korea och i världen som introduktion för kampkonsten"
+      ],
+      "category": "Historia",
       "level": "5"
     }
   ]
