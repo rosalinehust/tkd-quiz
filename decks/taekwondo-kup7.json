@@ -1,0 +1,737 @@
+{
+  "id": "taekwondo-kup7",
+  "title": "Kup 7",
+  "description": "",
+  "cards": [
+    {
+      "q": "Vad betyder 'Gunnun So Kaunde Bakat Palmok Makgi'",
+      "a": "Blockering i mitten med utsidan underarm",
+      "choices": [
+        "Blockering i mitten med utsidan underarm",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Handtekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Gunnun So Dung Joomuk Nopunde Yop Tarigi'",
+      "a": "Högt slag med baksidan av handen",
+      "choices": [
+        "Blockering i mitten med utsidan underarm",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Hoppande krokspark"
+      ],
+      "category": "Handtekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Gunnun So Dolmyo Makgi'",
+      "a": "Cirkulär blockering med underarm",
+      "choices": [
+        "Blockering i mitten med utsidan underarm",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Cirkulär blockering med underarm"
+      ],
+      "category": "Handtekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Gojung So Kaunde Baro Jirugi'",
+      "a": "Slag i fixerad ställning",
+      "choices": [
+        "Slag i fixerad ställning",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Cirkulär blockering med underarm"
+      ],
+      "category": "Handtekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Niunja So Ap Cha Busigi/Dollyo Chagi'",
+      "a": "Kombination med samma ben, framspark och sedan rundspark",
+      "choices": [
+        "Hoppande rundspark",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Kombination med samma ben, framspark och sedan rundspark"
+      ],
+      "category": "Bentekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Annun So Twimyo Yop Chagi'",
+      "a": "Hoppande sidspark \"saxteknik\"",
+      "choices": [
+        "Hoppande sidspark \"saxteknik\"",
+        "Hoppande yxspark",
+        "Yxspark inifrån och ut",
+        "Hoppande rundspark"
+      ],
+      "category": "Bentekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Niunja So Ap Cha Busigi/Yop Chagi'",
+      "a": "Kombination med samma ben, framspark och sedan sidspark",
+      "choices": [
+        "Kombination fram-, rund- och sidspark",
+        "Hoppande yxspark",
+        "Kombination med samma ben, framspark och sedan sidspark",
+        "Hoppande rundspark"
+      ],
+      "category": "Bentekniker",
+      "level": "7"
+    },
+    {
+      "q": "Vad innebär 'Sambo Matsogi'?",
+      "a": "3 stegsparring, startar i gående ställning med låg blockering",
+      "choices": [
+        "3 stegsparring, startar i gående ställning med låg blockering",
+        "stoppande",
+        "Rundspark (1 planka)",
+        "\"Följa John\" yxsparkar (1 min)"
+      ],
+      "category": "Kamp",
+      "level": "7"
+    },
+    {
+      "q": "Vad innebär 'Ap Chagi / Dollyo Chagi / Yop Chagi'?",
+      "a": "Kombination fram-, rund- och sidspark",
+      "choices": [
+        "Kombination fram-, rund- och sidspark",
+        "\"Följa John\" rundsparkar (1 min)",
+        "Kombination med samma ben, framspark och sedan rundspark",
+        "\"Följa John\" yxsparkar (1 min)"
+      ],
+      "category": "Redskapsträning",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Baro'?",
+      "a": "rättvänd/liksidig",
+      "choices": [
+        "omvänd/motsatt",
+        "rättvänd/liksidig",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Bandae'?",
+      "a": "omvänd/motsatt",
+      "choices": [
+        "omvänd/motsatt",
+        "rättvänd/liksidig",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Dung'?",
+      "a": "baksida",
+      "choices": [
+        "sjätte",
+        "rättvänd/liksidig",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Dasot'?",
+      "a": "femte",
+      "choices": [
+        "sjätte",
+        "rättvänd/liksidig",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Yasot'?",
+      "a": "sjätte",
+      "choices": [
+        "sjätte",
+        "sjunde",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Ilgop'?",
+      "a": "sjunde",
+      "choices": [
+        "tillbaka",
+        "sjunde",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Dolmyo'?",
+      "a": "cirkulär",
+      "choices": [
+        "tillbaka",
+        "cirkulär",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Bakuro'?",
+      "a": "utåtgående",
+      "choices": [
+        "utåtgående",
+        "innåtgående",
+        "baksida",
+        "femte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Dwichook'?",
+      "a": "baksida häl",
+      "choices": [
+        "häl",
+        "baksida häl",
+        "tår",
+        "handflata"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Yuhdup'?",
+      "a": "åttonde",
+      "choices": [
+        "åttonde",
+        "fjärde",
+        "sjunde",
+        "sjätte"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Ahop'?",
+      "a": "nionde",
+      "choices": [
+        "åttonde",
+        "fjärde",
+        "sjunde",
+        "nionde"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder 'Yeul'?",
+      "a": "nionde",
+      "choices": [
+        "åttonde",
+        "tionde",
+        "sjunde",
+        "nionde"
+      ],
+      "category": "Terminologi",
+      "level": "7"
+    },
+    {
+      "q": "Vad gjorde Choi Hong Hi i fängelset?",
+      "a": "För att behålla sin fysiska kondition, fortsatte Choi sin träning i fängelsecellen. Efter en tid i fängelset började många av hans fängelsekamrater och även en del av vakterna praktisera träningen.\n\nDet var då Choi Hong Hi började fundera över grunderna till en ny kampkonst.",
+      "type": "long",
+      "points": [
+        "fortsatte träningen",
+        "för att behålla sin fysiska kondition",
+        "började fundera över grunderna till en ny kampkonst"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Vad gjorde Choi Hong Hi i fängelset?",
+      "a": "",
+      "type": "long",
+      "points": [
+        "fortsatte träningen",
+        "för att behålla sin fysiska kondition",
+        "började fundera över grunderna till en ny kampkonst"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Från vilket land blev Korea befriat?",
+      "a": "Japan",
+      "choices": [
+        "Japan",
+        "Kina",
+        "Ryssland",
+        "USA"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Hur många dagar innan Choi Hong His dödsstraff skulle verkställas blev Korea befriat?",
+      "a": "Tre dagar",
+      "choices": [
+        "En dag",
+        "Tre dagar",
+        "En vecka",
+        "En månad"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Vad hände med Choi Hong Hi när Korea blev befriat?",
+      "a": "Han kom ut från fängelset",
+      "choices": [
+        "Han kom ut från fängelset",
+        "Han flydde från Korea",
+        "Han avrättades",
+        "Han blev landsförvisad"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Vad började Choi Hong Hi vara med och bygga upp efter att han lämnat fängelset?",
+      "a": "En ny självständig koreansk armé",
+      "choices": [
+        "En ny självständig koreansk armé",
+        "En kampsportsskola",
+        "Ett nytt fängelse",
+        "En japansk armé"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Vad stämmer om Choi Hong Hi?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Han hade blivit dömd till döden",
+        "Han gjorde en snabb karriär i armén",
+        "Han avrättades 1945",
+        "Han tillhörde den japanska armén"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Berätta vad som hände med Choi Hong Hi i samband med att Korea blev befriat från Japan.",
+      "a": "Tre dagar innan Choi Hong His dödsstraff skulle verkställas blev Korea befriat från Japan. Han kom ut från fängelset och blev en av de officerare som började bygga upp en ny självständig koreansk armé, där han gjorde en snabb och lysande karriär.",
+      "type": "long",
+      "points": [
+        "Korea blev befriat från Japan",
+        "Det skedde tre dagar innan dödsstraffet skulle verkställas",
+        "Choi Hong Hi kom ut från fängelset",
+        "Han blev en av officerarna som byggde upp en ny självständig koreansk armé",
+        "Han gjorde en snabb och lysande karriär"
+      ],
+      "category": "Historia",
+      "level": "7"
+    },
+    {
+      "q": "Vad är pseudonymen Do San till för?",
+      "a": "Patrioten Ahn Chang Ho (1876 - 1936)",
+      "choices": [
+        "Patrioten Ahn Chang Ho (1876 - 1936)",
+        "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\"",
+        "Nam Tae Hi",
+        "Patrioten Ahn Joong Gun"
+      ],
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Vad står dom 24 rörelsen i Do San Tul för?",
+      "a": "De 24 stegen representera hela livet av patrioten Ahn Chang Ho (1876 - 1936) som han ägnade åt att främja utbildningsnivån i Korea och dess frihetsrörelse.",
+      "type": "long",
+      "choices": [
+        "stegen representera hela livet av patrioten Ahn Chang Ho",
+        "ägnade livet åt att främja utbildningsnivån i Korea",
+        "ägnade livet åt frihetsrörelsen i Korea"
+      ],
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Vad är ett Tul (Mönster)?",
+      "a": "Ett bestämt antal attack- och försvarstekniker i grundform upplagda i en logisk ordning",
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Hur många Tul finns det i Taekwon-Do?",
+      "a": "24",
+      "choices": [
+        "14",
+        "24",
+        "34",
+        "44"
+      ],
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Vad symboliserar antalet Tul som finns och vad är Tul bra för?",
+      "a": "I Taekwon-Do finns det 24 olika mönster som symboliserar 24 timmar av en dag av evigheten eller ett helt liv.\nMönster utvecklar vighet, koordination, balans, kraft och andningskontroll.",
+      "type": "long",
+      "points": [
+        "24 Tul",
+        "timmar av en dag av evighete eller ett helt liv",
+        "Mönster utvecklar vighet, koordination, balans, kraft och andningskontroll"
+      ],
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Vad symboliserar antalet Tul som finns och vad är Tul bra för?",
+      "a": "I Taekwon-Do finns det 24 olika mönster som symboliserar 24 timmar av en dag av evigheten eller ett helt liv.\nMönster utvecklar vighet, koordination, balans, kraft och andningskontroll.",
+      "type": "long",
+      "points": [
+        "24 Tul",
+        "timmar av en dag av evighete eller ett helt liv",
+        "Mönster utvecklar vighet, koordination, balans, kraft och andningskontroll"
+      ],
+      "category": "Mönster",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder Ye Jol?",
+      "a": "Etikett",
+      "choices": [
+        "Etikett",
+        "Disciplin",
+        "Respekt",
+        "Självkontroll"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "När gäller etikettsreglerna?",
+      "a": "Alltid, oberoende var vi är eller vem vi är tillsammans med",
+      "choices": [
+        "Endast när man bär Dobok",
+        "Endast på träningen",
+        "Endast på tävling",
+        "Alltid, oberoende var vi är eller vem vi är tillsammans med"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad av följande tror många felaktigt om etikettsreglerna?",
+      "a": "Att de endast gäller när man bär Dobok, är på träning eller tävling",
+      "choices": [
+        "Att de gäller överallt",
+        "Att de endast gäller när man bär Dobok, är på träning eller tävling",
+        "Att de gäller även i hemmet",
+        "Att de bara gäller äldre personer"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vilken är den största fördelen med att träna Taekwon-Do?",
+      "a": "Disciplin, självkontroll och respekt",
+      "choices": [
+        "Disciplin, självkontroll och respekt",
+        "Att bli stark",
+        "Att vinna tävlingar",
+        "Att få svart bälte"
+      ],
+      "category": "Allmän",
+      "level": "7"
+    },
+    {
+      "q": "Vad är vi alltid, oavsett om vi bär Dobok eller inte?",
+      "a": "Taekwon-Do utövare",
+      "choices": [
+        "Taekwon-Do utövare",
+        "Instruktörer",
+        "Tävlingsdeltagare",
+        "Elever"
+      ],
+      "category": "Allmän",
+      "level": "7"
+    },
+    {
+      "q": "Vilka av följande personer gäller etikettsreglerna även gentemot?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Dina föräldrar",
+        "Dina mor- och farföräldrar",
+        "Äldre som inte tränar Taekwon-Do",
+        "Endast din instruktör"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vilka av följande är fördelar med att träna Taekwon-Do?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Disciplin",
+        "Självkontroll",
+        "Respekt",
+        "Pengar"
+      ],
+      "category": "Allmän",
+      "level": "7"
+    },
+    {
+      "q": "Vid vilka tillfällen gäller etikettsreglerna?",
+      "answer": [0, 1, 2, 3],
+      "type": "mc",
+      "options": [
+        "På träningen",
+        "På tävling",
+        "Hemma med familjen",
+        "När man umgås med äldre som inte tränar Taekwon-Do"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Förklara när etikettsreglerna gäller och varför de inte bara gäller på träningen.",
+      "a": "Etikettsreglerna gäller alltid, oberoende var vi är eller vem vi är tillsammans med. Många tror att de bara gäller när man bär Dobok, är på träning eller på tävling, men det är fel. Likt grundprinciperna gäller de i alla situationer, eftersom vi alltid är Taekwon-Do utövare.",
+      "type": "long",
+      "points": [
+        "Etikettsreglerna gäller alltid",
+        "Oberoende var vi är eller vem vi är tillsammans med",
+        "Det är fel att tro att de bara gäller med Dobok, på träning eller tävling",
+        "Likt grundprinciperna gäller de i alla situationer"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Hur ska du uppträda mot äldre personer som inte tränar Taekwon-Do, och vad är de största fördelarna med att träna Taekwon-Do?",
+      "a": "Etikettsreglerna gäller även äldre som inte tränar Taekwon-Do, till exempel föräldrar och mor- och farföräldrar. Man ska visa dem lika stor respekt och disciplin som man visar sin instruktör. Den största fördelen med Taekwon-Do är disciplin, självkontroll och respekt.",
+      "type": "long",
+      "points": [
+        "Visa äldre lika stor respekt och disciplin som mot instruktören",
+        "Exempel: föräldrar och mor- och farföräldrar",
+        "Etikettsreglerna gäller även de som inte tränar Taekwon-Do",
+        "Största fördelarna: disciplin, självkontroll och respekt"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Från vilken ställning bugar man?",
+      "a": "Charyot Sogi",
+      "choices": [
+        "Charyot Sogi",
+        "Narani Sogi",
+        "Gunnun Sogi",
+        "Niunja Sogi"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Hur ska man buga?",
+      "a": "I lugnt tempo med hela överkroppen",
+      "choices": [
+        "Snabbt med huvudet",
+        "I lugnt tempo med hela överkroppen",
+        "Endast med nacken",
+        "Med en snabb nick"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vem börjar buga?",
+      "a": "Den som är lägst graderad",
+      "choices": [
+        "Den som är högst graderad",
+        "Den som är äldst",
+        "Den som är lägst graderad",
+        "Instruktören"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "När reser man sig efter att ha bugat?",
+      "a": "När den med högre grad har rest sig",
+      "choices": [
+        "Direkt efter bugningen",
+        "När den med högre grad har rest sig",
+        "Efter fem sekunder",
+        "När instruktören säger till"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska bugningen komma från?",
+      "a": "Hjärtat",
+      "choices": [
+        "Hjärtat",
+        "Vanan",
+        "Rädslan",
+        "Plikten"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Hur lågt ska man buga när skillnaden i grad och ålder är stor?",
+      "a": "Lägre",
+      "choices": [
+        "Lägre",
+        "Högre",
+        "Likadant som alltid",
+        "Man bugar inte alls"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad visar man genom att buga?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Respekt",
+        "Självkontroll",
+        "Disciplin",
+        "Överlägsenhet"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska man tänka på när man bugar?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Det ska komma från hjärtat",
+        "Det ska göras med stolthet och respekt",
+        "Det ska göras så snabbt som möjligt",
+        "Det räcker att nicka med nacken"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad påverkar hur lågt man ska buga?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Skillnad i grad",
+        "Skillnad i ålder",
+        "Vilken tid på dagen det är",
+        "Hur länge man har tränat den dagen"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Beskriv hur man bugar korrekt och vem som börjar och slutar bugningen.",
+      "a": "Man bugar från Charyot Sogi i lugnt tempo med hela överkroppen, inte bara nacken. Bugningen ska komma från hjärtat och göras med stolthet och respekt. Den som är lägst graderad börjar buga och väntar med att resa sig tills den med högre grad har rest sig.",
+      "type": "long",
+      "points": [
+        "Från Charyot Sogi",
+        "I lugnt tempo med hela överkroppen, inte bara nacken",
+        "Ska komma från hjärtat med stolthet och respekt",
+        "Lägst graderad börjar buga",
+        "Lägst graderad väntar med att resa sig tills den med högre grad rest sig"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad betyder bugning inom kampsport och hur avgör man hur lågt man ska buga?",
+      "a": "Att buga är ett mycket gammalt sätt att visa respekt, självkontroll och disciplin. Det tar lång tid att lära sig buga korrekt. Ju större skillnad det är i grad och ålder, desto lägre ska man buga.",
+      "type": "long",
+      "points": [
+        "Ett mycket gammalt sätt att visa respekt, självkontroll och disciplin",
+        "Tar lång tid att lära sig korrekt",
+        "Ju större skillnad i grad och ålder, desto lägre ska man buga"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad hjälper Kamp att utveckla?",
+      "answer": [0, 1, 2, 3],
+      "type": "mc",
+      "choices": [
+        "Mod",
+        "Uppmärksamhet",
+        "Självkontroll",
+        "Ödmjukhet",
+        "Överlägsenhet"
+      ],
+      "category": "Kamp",
+      "level": "7"
+    },
+    {
+      "q": "Vad är inte tillåtet i sparring?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "choices": [
+        "Att träffa under bältet",
+        "Att träffa baksidan av kroppen",
+        "Att träffa ovanför bältet",
+        "Att träffa framsidan av kroppen"
+      ],
+      "category": "Kamp",
+      "level": "7"
+    },
+    {
+      "q": "Varför används skydd i sparring?",
+      "a": "för att inte skada varandra",
+      "choices": [
+        "För att inte få ont",
+        "För att inte skada varandra",
+        "För att det ser bra ut",
+        "För att man är feg"
+      ],
+      "category": "Kamp",
+      "level": "7"
+    },
+    {
+      "q": "Ge ett exempel för \"Snabb rörelse\"",
+      "a": "Tekniker utförda i snabbt tempo en efter den andra med två snabba utandningar. Exempel i Do San Tul teknik nr 15-16",
+      "type": "long",
+      "points": [
+        "Tekniker utförda i snabbt tempo",
+        "med två snabba utandningar",
+        "Do San Tul teknik nr 15-16"
+      ],
+      "category": "Teknik",
+      "level": "7"
+    }
+  ]
+}

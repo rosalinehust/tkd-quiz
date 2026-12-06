@@ -388,6 +388,248 @@
       ],
       "category": "Ställning",
       "level": "6"
+    },
+    {
+      "q": "Hur många steg tar du bakåt innan du bugar när du går ifrån en instruktör?",
+      "a": "Tre",
+      "choices": [
+        "Ett",
+        "Två",
+        "Tre",
+        "Fyra"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Hur ska du ta emot eller ge något till en instruktör?",
+      "a": "Med två händer",
+      "choices": [
+        "Med en hand",
+        "Med två händer",
+        "Med höger hand",
+        "Det spelar ingen roll"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska du försöka undvika att visa din instruktör, även under träning?",
+      "a": "Fotsulorna",
+      "choices": [
+        "Fotsulorna",
+        "Handflatorna",
+        "Dobok-bältet",
+        "Ansiktet"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska du aldrig göra mot en instruktör?",
+      "a": "Vända ryggen till",
+      "choices": [
+        "Vända ryggen till",
+        "Buga",
+        "Hälsa",
+        "Hålla upp dörren"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska du vänta på vid middag innan du sätter dig?",
+      "a": "Att instruktören har satt sig",
+      "choices": [
+        "Att maten kommer in",
+        "Att instruktören har satt sig",
+        "Att värden har ätit",
+        "Att alla har skålat"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Var ska instruktören sitta vid middagsbordet?",
+      "a": "Vid huvudänden eller vid mitten av bordet",
+      "choices": [
+        "Längst bort från värden",
+        "Vid huvudänden eller vid mitten av bordet",
+        "Vid dörren",
+        "Var som helst"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vem ska sitta bredvid instruktören vid middagen?",
+      "a": "Värden",
+      "choices": [
+        "Den lägst graderade",
+        "Värden",
+        "Den yngsta",
+        "Den som kom sist"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vem är den som beställer först?",
+      "a": "Instruktören",
+      "choices": [
+        "Instruktören",
+        "Värden",
+        "Den lägst graderade",
+        "Den äldsta eleven"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Hur ska du hålla glaset när du skålar eller tackar någon?",
+      "a": "Med två händer",
+      "choices": [
+        "Med en hand",
+        "Med två händer",
+        "Med fingertopparna",
+        "Ovanpå bordet"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vid skål, vem håller glaset lägst?",
+      "a": "Den med lägst grad",
+      "choices": [
+        "Den med högst grad",
+        "Den med lägst grad",
+        "Den äldsta",
+        "Värden"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad gör du när en instruktör kommer fram till eller lämnar bordet?",
+      "a": "Ställer dig upp",
+      "choices": [
+        "Ställer dig upp",
+        "Fortsätter sitta",
+        "Bugar sittande",
+        "Väntar tills han/hon har gått"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vilka av följande är exempel på bra uppförande mot en instruktör?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Använda ett vårdat språk utan svordomar",
+        "Hålla upp dörren när han/hon är på väg in eller ut",
+        "Artigt ta och bära något som instruktören bär på",
+        "Vända ryggen till när du går därifrån"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad gäller för instruktören vid middagen?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Instruktören beställer först",
+        "Instruktören dricker först",
+        "Instruktören smakar av maten först",
+        "Instruktören fyller på sitt eget glas"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska eleven göra vid middagen?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Fylla på instruktörens glas när det är lågt",
+        "Ta hand om det instruktören behöver",
+        "Fråga om tillstånd att lämna eller komma fram till bordet",
+        "Börja äta innan instruktören"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vilka saker ska man göra med två händer?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Ta emot något",
+        "Ge något",
+        "Hålla glaset",
+        "Hålla upp dörren"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Vad ska man göra innan man börjar äta och beställa vid middag med en instruktör?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Vänta tills instruktören har satt sig",
+        "Vänta tålmodigt tills instruktören har öppnat sin meny först",
+        "Beställa direkt för att spara tid",
+        "Låta den lägst graderade välja mat åt alla"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Ge exempel på hur du uppför dig artigt och respektfullt mot en instruktör utanför middagsbordet.",
+      "a": "Man använder ett vårdat språk utan svordomar och vänder aldrig ryggen mot en instruktör. När man går ifrån en instruktör tar man först tre steg bakåt och bugar. Man tar emot och ger saker med två händer, håller upp dörren och bär saker åt instruktören. Man försöker också undvika att visa fotsulorna.",
+      "type": "long",
+      "points": [
+        "Vårdat språk utan svordomar",
+        "Vänd aldrig ryggen mot en instruktör",
+        "Tre steg bakåt och buga när man går ifrån instruktören",
+        "Ta emot och ge med två händer",
+        "Håll upp dörren och bär saker åt instruktören",
+        "Undvik att visa fotsulorna"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Beskriv vilka regler som gäller för sittplatser, beställning och mat när en instruktör är med vid middagsbordet.",
+      "a": "Man väntar alltid tills instruktören har satt sig. Instruktören sitter vid huvudänden eller mitten av bordet och värden sitter bredvid. Man väntar tålmodigt tills instruktören har öppnat menyn. Instruktören beställer först och dricker eller smakar av maten först.",
+      "type": "long",
+      "points": [
+        "Vänta tills instruktören har satt sig",
+        "Instruktören sitter vid huvudänden eller mitten av bordet",
+        "Värden sitter bredvid instruktören",
+        "Vänta tills instruktören har öppnat sin meny",
+        "Instruktören beställer, dricker och smakar först"
+      ],
+      "category": "Etikett",
+      "level": "7"
+    },
+    {
+      "q": "Förklara hur du ska bete dig mot en instruktör vid middagsbordet när det gäller dryck, hjälp och att resa dig eller lämna bordet.",
+      "a": "När man skålar håller den med lägst grad glaset lägst och man håller glaset med två händer. Man låter aldrig instruktören fylla på sitt eget glas utan fyller på när det är lågt. Om instruktören behöver något tar eleven hand om det. Man frågar om tillstånd att lämna eller komma fram till bordet, ställer sig upp när instruktören kommer fram eller lämnar bordet och använder gott bordskick, till exempel inga armbågar på bordet.",
+      "type": "long",
+      "points": [
+        "Lägst grad håller glaset lägst vid skål",
+        "Håll glaset med två händer",
+        "Fyll på instruktörens glas när det är lågt",
+        "Eleven tar hand om det instruktören behöver",
+        "Fråga om tillstånd att lämna eller komma fram till bordet",
+        "Ställ dig upp när instruktören kommer fram eller lämnar bordet",
+        "Använd gott bordskick, t.ex. inga armbågar på bordet"
+      ],
+      "category": "Etikett",
+      "level": "7"
     }
   ]
 }

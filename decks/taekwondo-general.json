@@ -4,6 +4,17 @@
   "description": "",
   "cards": [
     {
+      "q": "Vad betyder 'Son Gisool'?",
+      "a": "Handtekniker",
+      "choices": [
+        "Mönster",
+        "Bentekniker",
+        "Handtekniker",
+        "Krosstekniker"
+      ],
+      "category": "Terminologi"
+    },
+    {
       "q": "Vad betyder 'Bal Gisool'?",
       "a": "Bentekniker",
       "choices": [
