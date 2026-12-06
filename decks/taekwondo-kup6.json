@@ -319,12 +319,13 @@
       "level": "6"
     },
     {
-      "q": "Vad symboliserar grönt bälte",
-      "a": "Grönt bälte symboliserar utvecklingen av växten när skickligheten i träningen utvecklas.",
-      "type": "long",
-      "points": [
-        "utvecklingen av växten",
-        "skickligare i träningen"
+      "q": "Vad står det gröna bältet för?",
+      "a": "Utvecklingen av växten",
+      "choices": [
+        "Utvecklingen av växten",
+        "Oskyldighet",
+        "Jorden",
+        "Mognad"
       ],
       "category": "Teori",
       "level": "6"

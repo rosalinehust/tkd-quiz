@@ -1,0 +1,606 @@
+{
+  "id": "taekwondo-kup8",
+  "title": "Kup 8",
+  "description": "",
+  "cards": [
+    {
+      "q": "Vad betyder 'Niunja So Sang Palmok Makgi'",
+      "a": "Tvillingblockering med underarm",
+      "choices": [
+        "Blockering i mitten med utsidan underarm",
+        "Högt slag med baksidan av handen",
+        "Yxspark inifrån och ut",
+        "Tvillingblockering med underarm"
+      ],
+      "category": "Handtekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Gunnun So Nopunde Baro Jirugi'",
+      "a": "Högt slag",
+      "choices": [
+        "Blockering i mitten med utsidan underarm",
+        "Högt slag med baksidan av handen",
+        "Högt slag",
+        "Hoppande krokspark"
+      ],
+      "category": "Handtekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Annun So Yop Chagi'",
+      "a": "Sidspark",
+      "choices": [
+        "Sidspark",
+        "Rundspark",
+        "Framspark",
+        "Yxspark"
+      ],
+      "category": "Bentekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Annun So Twimyo Yop Dollyo Chagi'",
+      "a": "Hoppande rundspark åt sidan, \"saxande\"",
+      "choices": [
+        "Hoppande krokspark",
+        "Hoppande rundspark åt sidan, \"saxande\"",
+        "Hoppande sidspark \"saxteknik\"",
+        "Hoppande yxspark, \"saxande\""
+      ],
+      "category": "Bentekniker",
+      "level": "8"
+    },
+    {
+      "q": "Hur många grundprinciper finns det inom Taekwon-Do?",
+      "a": "Fem",
+      "choices": [
+        "Tre",
+        "Fyra",
+        "Fem",
+        "Sex"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vilken är den femte och sista grundprincipen?",
+      "a": "Baekjul boolgool",
+      "choices": [
+        "Ye Ui",
+        "Yom Chi",
+        "In Nae",
+        "Baekjul boolgool"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder Baekjul boolgool?",
+      "a": "Okuvlig anda",
+      "choices": [
+        "Artighet",
+        "Integritet",
+        "Okuvlig anda",
+        "Självkontroll"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad gör en Taekwon-Do utövare om hon eller han ser att någon blir mobbad?",
+      "a": "Ingriper",
+      "choices": [
+        "Ingriper",
+        "Går därifrån",
+        "Tittar på",
+        "Skyller på någon annan"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Hur förhåller sig en Taekwon-Do utövare till att göra fel?",
+      "a": "Är inte rädd för att göra fel",
+      "choices": [
+        "Är rädd för att göra fel",
+        "Är inte rädd för att göra fel",
+        "Undviker allt som är svårt",
+        "Ger upp direkt"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad gör en Taekwon-Do utövare om andra gör det som är fel?",
+      "a": "Vågar själv göra det som är rätt",
+      "choices": [
+        "Gör som de andra",
+        "Vågar själv göra det som är rätt",
+        "Låtsas att hon eller han inte ser det",
+        "Väntar på att någon annan ska göra något"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vilka av följande är exempel på okuvlig anda?",
+      "answer": [0, 1, 2, 3],
+      "type": "mc",
+      "options": [
+        "Att våga prova sådant som är svårt",
+        "Att ingripa om någon blir mobbad",
+        "Att inte vara rädd för att göra fel",
+        "Att våga göra det som är rätt när andra gör det som är fel",
+        "Att följa med de andra även när de gör fel"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad stämmer om en Taekwon-Do utövare med okuvlig anda?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Vet att hon eller han kan",
+        "Vågar prova sådant som är svårt",
+        "Undviker det som är svårt",
+        "Är rädd för att göra fel"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Förklara vad grundprincipen okuvlig anda (Baekjul boolgool) innebär och ge exempel.",
+      "a": "Okuvlig anda (Baekjul boolgool) är den femte och sista grundprincipen inom Taekwon-Do. En utövare vet att hon eller han kan, ingriper om någon blir mobbad och vågar prova sådant som är svårt. Hon eller han är inte rädd för att göra fel och vågar själv göra det som är rätt när andra gör det som är fel.",
+      "type": "long",
+      "points": [
+        "Den femte och sista grundprincipen",
+        "Vet att man kan",
+        "Ingriper om någon blir mobbad",
+        "Vågar prova sådant som är svårt",
+        "Är inte rädd för att göra fel",
+        "Vågar göra det som är rätt när andra gör det som är fel"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vilket datum började Japan sitt deltagande i andra världskriget?",
+      "a": "7 december 1941",
+      "choices": [
+        "7 december 1941",
+        "15 augusti 1945",
+        "18 augusti 1945",
+        "1 september 1939"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vad startade i Korea när Japan började delta i andra världskriget?",
+      "a": "En allmän mobilisering av alla unga män till armén",
+      "choices": [
+        "En allmän mobilisering av alla unga män till armén",
+        "Ett fredsavtal med Korea",
+        "En ny kampsport",
+        "En befrielse av Korea"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vilken grad hade Choi Hong Hi efter sin militära utbildning?",
+      "a": "Löjtnant",
+      "choices": [
+        "Soldat",
+        "Löjtnant",
+        "General",
+        "Överste"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vart skickades Choi Hong Hi efter sin militära utbildning?",
+      "a": "Pyongyang",
+      "choices": [
+        "Seoul",
+        "Tokyo",
+        "Pyongyang",
+        "Busan"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Varför dömdes Choi Hong Hi till fängelse 1943?",
+      "a": "På grund av sin verksamhet inom den underjordiska koreanska självständighetsrörelsen",
+      "choices": [
+        "På grund av sin verksamhet inom den underjordiska koreanska självständighetsrörelsen",
+        "För att han vägrade gå in i armén",
+        "För att han hade stulit",
+        "För att han hade deserterat"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vilket datum skulle Choi Hong His dödsstraff verkställas?",
+      "a": "18 augusti 1945",
+      "choices": [
+        "7 december 1941",
+        "15 augusti 1945",
+        "18 augusti 1945",
+        "1 januari 1943"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vilka av följande stämmer om Choi Hong Hi?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Han blev löjtnant efter militär utbildning",
+        "Han skickades till Pyongyang",
+        "Han var aktiv i den underjordiska koreanska självständighetsrörelsen",
+        "Han dömdes till fängelse i 20 år"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vad stämmer om Choi Hong His straff?",
+      "answer": [0, 1],
+      "type": "mc",
+      "options": [
+        "Han dömdes 1943 till fängelse i 7 år",
+        "Fängelsestraffet omvandlades till dödsstraff",
+        "Han dömdes redan 1941",
+        "Han blev frikänd"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vad hände med Choi Hong His fängelsestraff och när skulle det verkställas?",
+      "a": "Fängelsestraffet på 7 år omvandlades till dödsstraff. Dödsstraffet skulle verkställas den 18 augusti 1945.",
+      "type": "long",
+      "points": [
+        "Fängelsestraffet på 7 år omvandlades till dödsstraff",
+        "Dödsstraffet skulle verkställas den 18 augusti 1945"
+      ],
+      "category": "Historia",
+      "level": "8"
+    },
+    {
+      "q": "Vem är Dan Gun Tul uppkallad efter?",
+      "a": "Helige Dan Gun, Koreas legendariske grundare, år 2333 f.Kr.",
+      "choices": [
+        "Patrioten Ahn Joong Gun",
+        "Helige Dan Gun, Koreas legendariske grundare, år 2333 f.Kr.",
+        "Patrioten Ahn Chang Ho (1876 - 1936)",
+        "Filosofen Yi I (1500-talet), även kallad \"Konfucius av Korea\""
+      ],
+      "category": "Mönster",
+      "level": "8"
+    },
+    {
+      "q": "Vad heter bältet på koreanska?",
+      "a": "Ti",
+      "choices": [
+        "Ti",
+        "Dobok",
+        "Tul",
+        "Sogi"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Hur många varv runt midjan knyts bältet?",
+      "a": "1 varv",
+      "choices": [
+        "1 varv",
+        "2 varv",
+        "3 varv",
+        "4 varv"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad står det vita bältet för?",
+      "a": "Oskyldighet",
+      "choices": [
+        "Oskyldighet",
+        "Fara",
+        "Mognad",
+        "Himlen"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad står det gula bältet för?",
+      "a": "Den jord som en växt slår rot i",
+      "choices": [
+        "Den jord som en växt slår rot i",
+        "Himlen",
+        "Växtens utveckling",
+        "Fara"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad symboliserar bältets ena varv runt midjan?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "När du satt upp ett mål ska du fullfölja det oavsett motgångar",
+        "Tjäna en herre/läromästare och var honom/henne trofast",
+        "Segra med endast ett drag",
+        "Att man alltid ska vinna tävlingar"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad gäller för bältet?",
+      "answer": [0, 1, 2],
+      "type": "mc",
+      "options": [
+        "Det ska aldrig nuddas golvet",
+        "Det ska aldrig kastas",
+        "Det ska aldrig läggas på golvet",
+        "Det ska knytas med tre varv"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vilken typ av rörelse använder de flesta teknikerna i TKD sig av?",
+      "a": "Vågrörelse",
+      "choices": [
+        "Vågrörelse",
+        "Cirkelrörelse",
+        "Rak rörelse",
+        "Studsrörelse"
+      ],
+      "category": "Teknik",
+      "level": "8"
+    },
+    {
+      "q": "Vad gör man först i förflyttningen vid steg framåt med slag?",
+      "a": "Slappnar av och överför vikten till det främre benet",
+      "choices": [
+        "Slappnar av och överför vikten till det främre benet",
+        "Sträcker upp hela kroppen",
+        "Låter kroppen falla",
+        "Skjuter upp kroppen med stödbenet"
+      ],
+      "category": "Teknik",
+      "level": "8"
+    },
+    {
+      "q": "Vad utnyttjar man i den avslutande delen av vågrörelsen?",
+      "a": "Dragningskraften",
+      "choices": [
+        "Dragningskraften",
+        "Stödbenets spänst",
+        "Motståndarens rörelse",
+        "Armarnas svängning"
+      ],
+      "category": "Teknik",
+      "level": "8"
+    },
+    {
+      "q": "Vad är viktigt att fallet samspelar med?",
+      "answer": [0, 1, 2, 3],
+      "type": "mc",
+      "options": [
+        "Ställning",
+        "Tekniken",
+        "Motsatt rörelse",
+        "Andning",
+        "Blickriktning"
+      ],
+      "category": "Teknik",
+      "level": "8"
+    },
+    {
+      "q": "Beskriv vågrörelsens delar när man tar steg framåt med slag.",
+      "a": "Man slappnar av och överför vikten till det främre benet och sjunker ner en bit i början. Sedan använder man stödbenet för att skjuta upp kroppen och passerar mittpunkten i förflyttningen. I den näst sista delen sträcker man upp hela kroppen och förbereder tekniken. I den avslutande delen utnyttjar man dragningskraften och låter kroppen falla, i samspel med ställning, teknik, motsatt rörelse och andning, i en acceleration för att skapa största möjliga kraft.",
+      "type": "long",
+      "points": [
+        "Slappna av och överför vikten till det främre benet",
+        "Sjunk ner en bit i början",
+        "Skjut upp kroppen med stödbenet",
+        "Passera mittpunkten i förflyttningen",
+        "Sträck upp hela kroppen och förbered tekniken",
+        "Utnyttja dragningskraften och låt kroppen falla",
+        "Samspela med ställning, teknik, motsatt rörelse och andning för största möjliga kraft"
+      ],
+      "category": "Teknik",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Hwaldung Pahdo'?",
+      "a": "Vågrörelse",
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Sonkut'?",
+      "a": "fingertopp",
+      "choices": [
+        "Handtekniker",
+        "fingertopp",
+        "stopp",
+        "handflata"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Tulgi'?",
+      "a": "stickande slag",
+      "choices": [
+        "stickande slag",
+        "Mönster",
+        "Omvänd",
+        "tillbaka"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Hechyo'?",
+      "a": "separera/kilformad",
+      "choices": [
+        "stickande slag",
+        "lediga / slut för idag",
+        "separera/kilformad",
+        "tillbaka"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Guman'?",
+      "a": "stopp",
+      "choices": [
+        "stickande slag",
+        "krok",
+        "separera/kilformad",
+        "stopp"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Parou'?",
+      "a": "tillbaka",
+      "choices": [
+        "tillbaka",
+        "armbåge",
+        "duckande",
+        "stopp"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Swiyo'?",
+      "a": "lediga",
+      "choices": [
+        "vertikal",
+        "träning",
+        "lediga / slut för idag",
+        "lediga"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Gibon Yonsup'?",
+      "a": "Grundtekniker",
+      "choices": [
+        "Grundtekniker",
+        "Mönster",
+        "Kamp",
+        "Självförsvar"
+      ],
+      "category": "Terminologi",
+      "level": "8"
+    },
+    {
+      "q": "Förklara Soonhwan Do och varför Choi Hong Hi skapade den",
+      "a": "För att visa för sina elever vad Taekwon-Do är skapade General Choi Hong Hi Soonhwan Do, Taekwon-Do cirkeln. Cirkeln visar hur Taekwon-Do är uppbyggd av 5 delar: Grundtekniker, Mönster, Kamp, Redskapsträning, Självförsvar.",
+      "type": "long",
+      "points": [
+        "Taekwon-Do cirkeln",
+        "För att visa för sina elever vad Taekwon-Do är",
+        "Cirkeln visar hur Taekwon-Do är uppbyggd",
+        "5 delar: Grundtekniker, Mönster, Kamp, Redskapsträning, Självförsvar"
+      ],
+      "category": "Teori",
+      "level": "8"
+    },
+    {
+      "q": "Vad är grundteknikerna bra för?",
+      "a": "Grundtekniksträningen utvecklar tålamod och noggrannhet i teknikerna och man lär sig varför man gör en teknik på ett visst sätt.",
+      "type": "long",
+      "points": [
+        "utvecklar tålamod och noggrannhet",
+        "man lär sig varför man gör en teknik på ett visst sätt"
+      ],
+      "category": "Teori",
+      "level": "8"
+    },
+    {
+      "q": "Vad gäller för Dojangen?",
+      "answer": [0, 1, 2, 3],
+      "type": "mc",
+      "options": [
+        "Dojangen ska respekteras (lika mycket som instruktören)",
+        "Dojangen ska hållas ren och snygg",
+        "I dojangen är det förbjudet att spotta och använda svordomar",
+        "Man ska alltid buga när man kommer in eller lämna dojangen",
+        "Inget särskilt"
+      ],
+      "category": "Allmän",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Gunnun So Sun Sonkut Tulgi'?",
+      "a": "Stickande slag med fingertopparna",
+      "choices": [
+        "Stickande slag med fingertopparna",
+        "Högt slag med baksidan av handen",
+        "Cirkulär blockering med underarm",
+        "Separerande blockering"
+      ],
+      "category": "Handtekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Gunnun So Hechyo Palmok Makgi'?",
+      "a": "Separerande blockering",
+      "choices": [
+        "Högt slag med baksidan av handen",
+        "Cirkulär blockering med underarm",
+        "Blockering i mitten med utsidan underarm",
+        "Separerande blockering"
+      ],
+      "category": "Handtekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Niunja So Yop Chagi'?",
+      "a": "Sidspark",
+      "choices": [
+        "Rundspark",
+        "Sidspark",
+        "Blockering i mitten med utsidan underarm",
+        "Separerande blockering"
+      ],
+      "category": "Bentekniker",
+      "level": "8"
+    },
+    {
+      "q": "Vad betyder 'Niunja So Twimyo Dollyo Chagi'?",
+      "a": "Hoppande rundspark, \"saxande\"",
+      "choices": [
+        "Hoppande yxspark, \"saxande\"",
+        "Sidspark",
+        "Hoppande rundspark åt sidan, \"saxande\"",
+        "Hoppande rundspark, \"saxande\""
+      ],
+      "category": "Bentekniker",
+      "level": "8"
+    }
+  ]
+}

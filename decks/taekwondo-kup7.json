@@ -686,7 +686,7 @@
       "q": "Vad hjälper Kamp att utveckla?",
       "answer": [0, 1, 2, 3],
       "type": "mc",
-      "choices": [
+      "options": [
         "Mod",
         "Uppmärksamhet",
         "Självkontroll",
@@ -700,7 +700,7 @@
       "q": "Vad är inte tillåtet i sparring?",
       "answer": [0, 1, 2],
       "type": "mc",
-      "choices": [
+      "options": [
         "Att träffa under bältet",
         "Att träffa baksidan av kroppen",
         "Att träffa ovanför bältet",
